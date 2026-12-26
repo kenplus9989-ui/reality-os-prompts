@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three-Tier Pricing</title><meta name="description" content="Work out your floor price, what you earn per hour and how many sales you need."><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="price"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">Reality-OS Free Toolkit</a><a class="lang" href="../zh/05-price.html" lang="zh-Hant">中文</a></header>
+<main id="main"><section class="phead tool"><div class="wrap"><h1>Proven systems + what only you bring</h1><p>You don’t have to invent a market or copy someone else’s life. First work out what each price leaves you, then decide what to sell.</p><div class="grab"><b>Came from a post or video?</b><span><a class="button" href="../files/en/05-starter-kit.pdf">Get the starter kit PDF</a><a class="buttonalt" href="#res">Copy the prompt, tick the checks</a></span></div></div></section>
+<section class="toolpage" id="tool"><div class="wrap"><div class="hubtool" id="price" data-tool="price">
+<div class="ht-top"><h2>Three-Tier Pricing</h2><button class="buttonalt sm" type="button" data-act="example">See an example</button></div>
+<label class="lbl" for="pName">What are you selling?</label><input class="field" id="pName" maxlength="60" placeholder="e.g. storage plans for studios">
+<div class="two"><label>Least you want to earn per hour<input class="field" type="number" id="pRate" min="0" inputmode="numeric"></label><label>Platform and payment fees (%)<input class="field" type="number" id="pFee" min="0" max="90" step="0.1"></label><label>Fixed costs per month<input class="field" type="number" id="pFix" min="0" inputmode="numeric"></label><label>How much to keep per month<input class="field" type="number" id="pGoal" min="0" inputmode="numeric"></label></div>
+<label>Prices of similar products, separated by commas<input class="field" id="pMkt" placeholder="e.g. 590, 990, 2500"></label>
+<h3>Three ways to sell</h3><p class="hint">Hours means your extra time for each sale. For something you make once and keep selling, enter 0 or a very small number.</p><div id="pRows" class="rows"></div>
+<div class="outbox" id="pOut" aria-live="polite"></div>
+<div class="row mt"><button class="button" type="button" data-act="toRemix">Take this product and write content</button><button class="buttonalt" type="button" data-act="copy">Copy the result</button></div>
+<p class="msg" data-msg role="status"></p></div>
+</div></section>
+<section id="res"><div class="wrap"><h2 id="kit">#05 Small Improvement Starter Kit</h2><p>If you came from a video or post, these three are what you want: do the 90-second check first, fill in the canvas once all four pass, then use the prompt to take it apart.</p><div class="hubres"><div><ul class="files"><li><a href="../files/en/05-starter-kit.pdf" target="_blank" rel="noopener"><b>Starter kit PDF (all three inside)</b><small>Tick, type or print it</small></a></li></ul><details class="res"><summary>Prompt: take apart a proven business and improve one part</summary><p>Paste it all into the AI you use, then paste a competitor’s product description after it.</p><pre class="prompt" id="p05k" tabindex="0">You are a “small improvement architect” with twenty years of experience in business strategy and lean startups. Help the user take apart a proven business case, popular content or software product, and find improvements that cost very little, carry little risk and make a noticeable 10% difference. Firmly stop the user from inventing the wheel from scratch.
+
+Use this structure for the analysis:
+
+1. [The core need underneath]
+* Which lasting need of the audience does it meet? (e.g. saving time, easing worry, making a decision cheaper, identity)
+* What is the smallest complete loop that makes it work?
+2. [Pain points and over-design]
+* Which features do 80% of users not need, yet push up the cost?
+* Where do users complain, get frustrated or leave? (e.g. too complicated, awkward file format, no answer after the sale)
+3. [Low-cost improvements worth 10%]
+* For each of these four angles, give 1-2 suggestions that need only a small change to stand out:
+  a. New setting: a different niche or a very specific group.
+  b. Better delivery: change the form (e.g. from a thick ebook to a one-click copy sheet).
+  c. Less friction: simplify the steps before use and halve the time to a first result.
+  d. New framing: a completely different angle or plainer words.
+4. [Don’t-reinvent warning and 7-day test]
+* State bluntly where this idea may rest on imagined demand.
+* Design a very small test that needs no code and little stock, and shows within 7 days whether people will pay.
+
+Be clear, objective, dense and structured. Sound professional and decisive, and go straight to the business point.</pre><button class="button sm" type="button" data-copy="p05k">Copy the prompt</button><span class="msg" role="status"></span></details></div><div class="card chk" data-check="c05"><h3>90-second safety check before you start</h3><label><input type="checkbox"><span><b>Is the need real?</b><small>Someone in the market already earns from it, or many people have paid for it.</small></span></label><label><input type="checkbox"><span><b>Are you changing only 10%?</b><small>You adjust the process or the delivery, and don’t rewrite the foundation.</small></span></label><label><input type="checkbox"><span><b>Is there only one path?</b><small>Every promotion points to the same entry and the same number.</small></span></label><label><input type="checkbox"><span><b>Are your materials clean?</b><small>Images, video and music are your own or clearly licensed.</small></span></label><p class="msg" role="status"></p><button class="buttonalt sm" type="button" data-check-reset>Start over</button></div></div>
+<h2>#05 free resources</h2><div class="hubres"><div><details class="res"><summary>#05-A Prompt: take stock of your value</summary><p>The AI asks one question at a time, then sorts your answers into “skill, evidence, who needs it, smallest product”.</p><pre class="prompt" id="p05a" tabindex="0">You are a personal value reviewer. Ask me only one question at a time and organize after I finish. Do not exaggerate my abilities or make up results.
+
+Ask in order:
+1. In the past year, what did people come to you for help with? (Give 3 real examples)
+2. What do you find fairly easy that others find hard?
+3. What have you already made that you could show someone right now?
+4. Who already trusts you? Which people can you contact directly?
+5. How many hours a week can you really give?
+6. What would you not do for any amount of money?
+
+Finally, make one table: skill | evidence (something that really happened) | who needs it | the smallest product to make first. Mark anything without evidence as “to be confirmed”.</pre><button class="button sm" type="button" data-copy="p05a">Copy the prompt</button><span class="msg" role="status"></span></details><details class="res"><summary>#05-B Prompt: take apart and recombine a proven business model</summary><p>Paste in a competitor’s prices and real reviews, then recombine them into a version that fits you.</p><pre class="prompt" id="p05b" tabindex="0">I want to take apart a business model people already pay for, then recombine it into a version that suits me.
+
+What I’m studying: [brand or product name]
+Its public prices: [prices and plans]
+5 real reviews I read: [paste them here]
+My conditions: [ ] hours a week, resources I have [ ], things I won’t do [ ]
+
+Answer in five parts:
+1. What one thing does it solve for customers? How did they cope before?
+2. How does it charge, deliver, and bring customers back?
+3. Which complaints repeat in the reviews? Quote the sentences I pasted.
+4. Which practices can I borrow, and which only work at its size?
+5. Recombine 2 versions under my conditions, each with: who it’s for, what is delivered, how it charges, and the first assumption to test.
+
+Reason only from what I pasted. Write “guess” where you are guessing, and say so plainly if there isn’t enough information.</pre><button class="button sm" type="button" data-copy="p05b">Copy the prompt</button><span class="msg" role="status"></span></details><h3>#05-C Product ladder and pricing</h3><p>That’s the Three-Tier Pricing tool above.</p></div>
+<div class="card" id="funnel"><h3>#05-D Sales path check</h3><p class="hint">Enter last month’s real numbers to see which part to fix first.</p><div class="fgrid"><label>People who saw it<input class="field" type="number" min="0" inputmode="numeric" data-f="f0"></label><label>Asked about it<input class="field" type="number" min="0" inputmode="numeric" data-f="f1"></label><label>Paid<input class="field" type="number" min="0" inputmode="numeric" data-f="f2"></label><label>Received it smoothly<input class="field" type="number" min="0" inputmode="numeric" data-f="f3"></label><label>Came back or referred someone<input class="field" type="number" min="0" inputmode="numeric" data-f="f4"></label></div><div id="funnelOut" aria-live="polite"></div></div></div><p class="note">Stuck on a step?<a class="textlink" href="https://lin.ee/WicJl7c" data-line="I’m using #05 Three-Tier Pricing and I’m stuck on: " target="_blank" rel="noopener noreferrer">Ask Mango on LINE</a></p></div></section></main>
+<footer class="tf"><p>Free to use. What you type stays in your browser and is never uploaded. <a class="textlink" href="https://kenplus.tw">kenplus.tw</a> (site in Chinese)</p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="Your question is copied. Paste it in LINE to send.";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/en/hub.js"></script>
+</body></html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entry Point Check</title><meta name="description" content="Before you start, check whether anyone pays for it and who you would serve."><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="cut"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">Reality-OS Free Toolkit</a><a class="lang" href="../zh/04-cut.html" lang="zh-Hant">中文</a></header>
+<main id="main"><section class="phead tool"><div class="wrap"><h1>Market and Business Research</h1><p>Real demand is where people already pay. Use other people’s reviews to find the small part you can do better.</p><div class="grab"><b>Came from a post or video?</b><span><a class="button" href="#res">Get the #04 free resources</a></span></div></div></section>
+<section class="toolpage" id="tool"><div class="wrap"><div class="hubtool" id="cut" data-tool="cut">
+<div class="ht-top"><h2>Entry Point Check</h2><button class="buttonalt sm" type="button" data-act="example">See an example</button></div>
+<label class="lbl" for="cMk">Which market do you want to enter?</label><input class="field" id="cMk" maxlength="60" placeholder="e.g. home organizing">
+<h3>1. Three competitors already making money</h3><p class="hint">They don’t need the same name, just the same problem solved. Copy bad reviews word for word.</p><div id="cRows" class="rows"></div><button class="buttonalt sm" type="button" data-act="add">Add another competitor</button>
+<h3>2. Narrow it in three layers</h3><label>Serve only which kind of person?<input class="field" id="cWho" maxlength="60" placeholder="e.g. renters who just moved into a studio"></label><label>What result will they have within 7 days?<input class="field" id="cGive" maxlength="60" placeholder="e.g. a storage list they can shop from"></label><label>Why would they trust you?<input class="field" id="cMe" maxlength="80" placeholder="e.g. I’ve lived in five studios myself"></label><label>Where can you find these people directly?<input class="field" id="cPlace" maxlength="60" placeholder="e.g. rental groups, dorm chats"></label>
+<div class="outbox" id="cOut" aria-live="polite"></div>
+<div class="row mt"><button class="button" type="button" data-act="toPrice">Take the competitor prices to pricing</button><button class="buttonalt" type="button" data-act="copyPrompt">Copy as an AI analysis prompt</button><button class="buttonalt" type="button" data-act="copy">Copy the result</button></div>
+<p class="msg" data-msg role="status"></p></div>
+</div></section>
+<section id="res"><div class="wrap"><h2>#04 free resources</h2><div class="hubres"><div><details class="res"><summary>#04-A Positioning gap prompt</summary><p>Paste the whole thing into an AI and answer its questions one by one.</p><pre class="prompt" id="p04" tabindex="0"># Role and task
+You are a positioning expert with ten years of experience advising small teams on business strategy. You help solo creators and small businesses find overlooked gaps in mature markets that look taken by big companies and top influencers, and build a niche product that can set its own price.
+
+# Background principles
+1. Big demand lives in big markets. A field nobody is in is almost always false demand.
+2. A small team must never compete with giants on resources, breadth or low price.
+3. The only way through: shrink who you serve, focus on one overlooked group, and give a very specific result.
+
+# Process
+Guide me through these four steps in order. Ask question 1 first, wait for my answer, then dig deeper. Do not output everything at once:
+
+## Step 1: Survey the mature market
+Ask me: “Which field do you most want to enter? Which 2 or 3 brands or people are considered the strongest in it?”
+
+## Step 2: Find the big players’ blind spots
+Based on my answer, analyze:
+1. Which small groups must these big players give up on to keep their scale?
+2. Where does standardization make their product too much trouble, or hard to actually use?
+3. In bad reviews and complaints, which unmet need comes up most?
+
+## Step 3: Three-layer repositioning (the core)
+Create 3 specific positioning options. Each must include:
+- Audience: which specific group in which situation? (For example, not “fitness for everyone” but “simple stretches that ease neck and shoulder pain for desk-bound engineers”)
+- Delivery: which small deliverable shows a result within 7 days, instead of a big all-in-one course or service?
+- Trust: how does my background give this group a reason to feel close and understood?
+
+## Step 4: Path to the first order
+For the most workable option, list 3 specific actions for the next 7 days that test whether the target group will pay, with no ad spend and no complicated website.</pre><button class="button sm" type="button" data-copy="p04">Copy the prompt</button><span class="msg" role="status"></span></details><h3>Files to download</h3><ul class="files"><li><a href="../files/en/04-a-prompt.txt" download><b>#04-A Prompt (text file)</b><small>Full version</small></a></li><li><a href="../files/en/04-b-checklist.pdf" target="_blank" rel="noopener"><b>#04-B Checklist before you enter (PDF)</b><small>1 page</small></a></li><li><a href="../files/en/04-c-matrix.pdf" target="_blank" rel="noopener"><b>#04-C Three-layer matrix (PDF)</b><small>1 page, fill in by hand</small></a></li></ul></div><div class="card chk" data-check="c04"><h3>#04-B 90-second check before you enter</h3><label><input type="checkbox"><span><b>Competitors</b><small>At least 3 competitors make steady money. If there are none, first doubt whether the demand is real.</small></span></label><label><input type="checkbox"><span><b>The big players’ blind spot</b><small>Big companies don’t want this angle, or can’t do it at their size.</small></span></label><label><input type="checkbox"><span><b>Who pays</b><small>You can name the first customers in 10 seconds and know where to find them.</small></span></label><label><input type="checkbox"><span><b>A quick result</b><small>Solve one specific thing in a short time. Not everything at once.</small></span></label><label><input type="checkbox"><span><b>Links and numbers</b><small>Captions and voiceovers use the same number, and every link goes to the same hub page.</small></span></label><p class="msg" role="status"></p><button class="buttonalt sm" type="button" data-check-reset>Start over</button></div></div><p class="note">Stuck on a step?<a class="textlink" href="https://lin.ee/WicJl7c" data-line="I’m using the #04 Entry Point Check and I’m stuck on: " target="_blank" rel="noopener noreferrer">Ask Mango on LINE</a></p></div></section></main>
+<footer class="tf"><p>Free to use. What you type stays in your browser and is never uploaded. <a class="textlink" href="https://kenplus.tw">kenplus.tw</a> (site in Chinese)</p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="Your question is copied. Paste it in LINE to send.";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/en/hub.js"></script>
+</body></html>

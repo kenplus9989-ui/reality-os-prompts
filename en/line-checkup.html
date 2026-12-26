@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LINE Check for Small Shops</title><meta name="description" content="See which settings your LINE Official Account is missing and estimate the monthly fee (Taiwan plans)."><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/line-checkup.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="line"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">Reality-OS Free Toolkit</a><a class="lang" href="../zh/line-checkup.html" lang="zh-Hant">中文</a></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+ <div class="eyebrow">Free tool · for shop owners</div>
+ <h1>3-minute LINE check for small shops:<br>How many hours a month go on repeat messages?</h1>
+ <p class="muted">Answer 10 questions and get: a score, hours you could save each month, sales you may be missing, and <b>3 settings you can change yourself today</b>. You don’t need to leave any details to see the result.</p>
+</div></div>
+
+<div class="wrap" id="quiz">
+ <div class="prog" aria-hidden="true"><i id="bar"></i></div><div class="small" id="pct">0 / 10</div>
+ <form id="qf" onsubmit="return false">
+  <div class="q"><b><span class="n">1</span>Your trade</b><select name="ind" id="ind" aria-label="Your trade">
+   <option value="beauty">Hair, nails, lashes, beauty</option><option value="food">Restaurant, dessert, takeout</option><option value="edu">Tutoring, lessons, courses</option><option value="clinic">Clinic, physio, counseling front desk</option><option value="studio">Studio, photography, design, freelance</option><option value="retail">Retail, select shop, online shop</option><option value="stay">Guesthouse, hotel, camping</option><option value="other">Other services</option></select></div>
+  <div class="q"><b><span class="n">2</span>How many messages does your LINE Official Account get a day?</b><div class="opts" data-q="msgs">
+   <label><input type="radio" name="msgs" value="5"><span>Under 10</span></label><label><input type="radio" name="msgs" value="20"><span>10–30</span></label><label><input type="radio" name="msgs" value="50"><span>30–80</span></label><label><input type="radio" name="msgs" value="120"><span>Over 80</span></label></div></div>
+  <div class="q"><b><span class="n">3</span>How many of them are repeat questions? (price, hours, address, how to book)</b><div class="opts" data-q="rep">
+   <label><input type="radio" name="rep" value=".3"><span>About 30%</span></label><label><input type="radio" name="rep" value=".5"><span>About half</span></label><label><input type="radio" name="rep" value=".7"><span>Over 70%</span></label><label><input type="radio" name="rep" value=".4"><span>Not sure</span></label></div></div>
+  <div class="q"><b><span class="n">4</span>How long before a customer gets a reply, on average?</b><div class="opts" data-q="resp">
+   <label><input type="radio" name="resp" value="0"><span>Within 10 minutes</span></label><label><input type="radio" name="resp" value="1"><span>Within 1 hour</span></label><label><input type="radio" name="resp" value="2"><span>Within half a day</span></label><label><input type="radio" name="resp" value="3"><span>Often the next day</span></label></div></div>
+  <div class="q"><b><span class="n">5</span>Do you still answer LINE after work or on days off?</b><div class="opts" data-q="after">
+   <label><input type="radio" name="after" value="0"><span>No, an auto-reply tells them</span></label><label><input type="radio" name="after" value="2"><span>Sometimes</span></label><label><input type="radio" name="after" value="3"><span>Almost every day</span></label></div></div>
+  <div class="q"><b><span class="n">6</span>Which features are set up? (choose all that apply)</b><div class="opts" data-q="feat">
+   <label><input type="checkbox" name="feat" value="welcome"><span>Welcome message for new friends</span></label><label><input type="checkbox" name="feat" value="auto"><span>Keyword auto-reply</span></label><label><input type="checkbox" name="feat" value="menu"><span>Rich menu</span></label><label><input type="checkbox" name="feat" value="hours"><span>Out-of-hours message</span></label><label><input type="checkbox" name="feat" value="tags"><span>Friend tags / segments</span></label><label><input type="checkbox" name="feat" value="none"><span>None of these</span></label></div></div>
+  <div class="q"><b><span class="n">7</span>How do customers book or order?</b><div class="opts" data-q="book">
+   <label><input type="radio" name="book" value="0"><span>Online booking / form</span></label><label><input type="radio" name="book" value="2"><span>Back and forth in chat</span></label><label><input type="radio" name="book" value="3"><span>A mix of phone, chat and paper</span></label></div></div>
+  <div class="q"><b><span class="n">8</span>In the past month, did you lose any customer through a late or missed reply?</b><div class="opts" data-q="lost">
+   <label><input type="radio" name="lost" value="0"><span>No</span></label><label><input type="radio" name="lost" value="1"><span>1–2</span></label><label><input type="radio" name="lost" value="4"><span>3–5</span></label><label><input type="radio" name="lost" value="8"><span>More, or don’t know</span></label></div></div>
+  <div class="q"><b><span class="n">9</span>How often do you send a broadcast to friends?</b><div class="opts" data-q="bc">
+   <label><input type="radio" name="bc" value="0"><span>Planned every month</span></label><label><input type="radio" name="bc" value="2"><span>When I think of it</span></label><label><input type="radio" name="bc" value="3"><span>Almost never</span></label></div></div>
+  <div class="q"><b><span class="n">10</span>How much does one customer spend on average? (used to estimate missed sales)</b>
+   <div class="row"><input type="number" id="aov" aria-label="Average spend per customer (NT$)" min="0" step="50" placeholder="e.g. 800" inputmode="numeric"><div class="small" style="align-self:center">NT$ per visit. Leave blank if unsure; a trade average is used.</div></div></div>
+  <button class="btn" type="button" id="go" style="width:100%;margin-top:6px">See my result</button>
+  <p class="small" style="text-align:center">Worked out in your browser only. Nothing is sent automatically.</p>
+ </form>
+</div>
+
+<section id="result" class="wrap" aria-live="polite">
+ <div class="score"><div class="ring" id="ring">--</div><div><div class="eyebrow" style="color:var(--gold)">Your LINE score</div><h2 id="grade" style="color:#fff;margin:4px 0"></h2><div id="gradeTxt" style="color:#ddd"></div></div></div>
+ <div class="kpis">
+  <div class="kpi"><div class="v" id="kHours">0</div><div class="l">hours/month spent on repeat questions</div></div>
+  <div class="kpi"><div class="v" id="kSave">0</div><div class="l">hours/month you could save once set up</div></div>
+  <div class="kpi"><div class="v" id="kLost">NT$0</div><div class="l">Monthly sales you may be losing (estimate)</div></div>
+ </div>
+ <p class="small">How it is estimated: each repeat message takes about 1.5 minutes; automation handles about 70% of them; lost sales = lost customers × average spend. These are estimates to show the scale. Go by your own account’s numbers.</p>
+
+ <h2 style="margin-top:26px">3 things you can change yourself today</h2>
+ <div id="fixes"></div>
+
+
+
+ 
+ <p style="margin-top:20px"><a class="btn ghost" href="#quiz" onclick="location.reload()">Start again</a></p>
+</section>
+<section class="wrap" id="fee"><h2>Which monthly LINE plan do you need?</h2><p class="muted">LINE changed its fees on 2026/11/01. Enter two numbers to see what you would pay each month.</p>
+<div class="row"><label>Friends you can broadcast to<input type="number" id="feeF" min="0" inputmode="numeric" placeholder="e.g. 800"></label><label>Broadcasts per month<input type="number" id="feeP" min="0" inputmode="numeric" placeholder="e.g. 4"></label></div><div id="feeOut" aria-live="polite"></div>
+<p class="muted small">Welcome messages, one-to-one chat and auto-replies don’t count. Amounts exclude tax, taken from the <a href="https://tw.linebiz.com/column/LINEOA-2026-Price-Plan/" target="_blank" rel="noopener noreferrer">official LINE notice ↗</a>, checked 2026/12/24. The official page is the final word.</p></section>
+</main>
+<footer class="tf"><p>Free to use. What you type stays in your browser and is never uploaded. <a class="textlink" href="https://kenplus.tw">kenplus.tw</a> (site in Chinese)</p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="Your question is copied. Paste it in LINE to send.";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/en/line-checkup.js"></script>
+</body></html>

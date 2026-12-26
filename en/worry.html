@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Worry Sorter</title><meta name="description" content="Separate facts from worries that haven’t happened and keep one 15-minute move."><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="m2"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">Reality-OS Free Toolkit</a><a class="lang" href="../zh/worry.html" lang="zh-Hant">中文</a></header>
+<main id="main">
+<section class="phead tool"><div class="wrap"><h1>Head won’t stop? Turn the noise down first</h1><p>Write the three layers in order: facts, imagined worries, the one thing you control. What you write stays on this device.</p></div></section>
+<section class="toolpage"><div class="wrap">  <div class="m2" id="m2">
+   <div class="m2-top">
+    <div><div class="eyebrow">M2 · NOISE REDUCTION</div>
+     <h2 style="font-size:clamp(22px,3vw,30px);margin:8px 0">Worry Sorter</h2>
+     <p class="sub" style="margin:0">When your head is full, write the three layers in order and you will see what is really stuck.</p></div>
+    <div class="m2-prog" aria-live="polite"><span class="m2-dot" id="d1"></span><span class="m2-dot" id="d2"></span><span class="m2-dot" id="d3"></span><span id="m2ProgT">0 / 3 layers done</span></div>
+   </div>
+
+   <label class="lbl" for="m2Topic">The messiest thing in your head today</label>
+   <input class="field" id="m2Topic" maxlength="80" placeholder="e.g. I haven’t started next week’s slides">
+
+   <section class="layer" id="L1">
+    <div class="lh"><span class="ln">1</span><div><h4>Layer 1 | Plain facts</h4><p>What has actually happened?</p></div></div>
+    <p class="tip">Take out every adjective and feeling. Write only what a phone camera could film: times, numbers, how much is done.</p>
+    <div class="ex"><div><small>Before</small>I’m hopelessly behind, I’m finished</div><div class="arrow" aria-hidden="true">→</div><div><small>After</small>3 days to the deadline, 30% done</div></div>
+    <label class="lbl" for="m2Fact" style="margin-top:0">My facts</label>
+    <textarea id="m2Fact" placeholder="__ left until __, __ done so far"></textarea>
+    <div class="lint" id="m2Lint" aria-live="polite"></div>
+    <p class="hint" style="margin:8px 0 0">These hints come from simple word rules. They are only suggestions; you decide what to write.</p>
+   </section>
+
+   <section class="layer" id="L2">
+    <div class="lh"><span class="ln">2</span><div><h4>Layer 2 | Cross out the imagined</h4><p>Which worries haven’t happened yet?</p></div></div>
+    <p class="tip">“What if…”, “If…”, “Will they think…” all go here. Then box them up and set them aside. You are not ignoring them. You are just not paying today for things that haven’t happened.</p>
+    <div class="wrow"><input class="field" id="m2W" aria-label="Worries that haven’t happened" maxlength="60" placeholder="e.g. What if the client doesn’t like it?"><button class="button sm" data-m2="addW" type="button">Add</button></div>
+    <div class="wchips" id="m2Chips" role="group" aria-label="Worry list, tap to cross out"></div>
+    <div class="row"><label style="font-size:14px;display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="m2NoW" style="width:20px;height:20px;accent-color:#FF7A00"> Nothing imagined this time, go on</label></div>
+    <div class="sidebox" id="m2Side" hidden><p><b>Worries set aside</b> <span id="m2SideN"></span></p><ul id="m2SideL"></ul></div>
+   </section>
+
+   <section class="layer" id="L3">
+    <div class="lh"><span class="ln">3</span><div><h4>Layer 3 | The one thing you control</h4><p>The 1 point I can work on right now</p></div></div>
+    <p class="tip">Look at the facts in layer 1 and ask: “If I only had 15 minutes, which move would push this forward one square?” Write only 1.</p>
+    <label class="lbl" for="m2Act" style="margin-top:0">15-minute move</label>
+    <input class="field" id="m2Act" maxlength="60" placeholder="e.g. Write the title of the first slide">
+    <div class="lint" id="m2ActLint" aria-live="polite"></div>
+    <div class="rng"><div class="t"><label for="m2B"><b>Before you write: how anxious are you?</b></label><span class="num" id="m2BV">5</span></div><input type="range" id="m2B" min="0" max="10" value="5"><div class="e"><span>0 calm</span><span>10 very anxious</span></div></div>
+    <div class="act">
+     <div class="ring"><svg viewBox="0 0 128 128" aria-hidden="true"><circle class="bg" cx="64" cy="64" r="54"/><circle class="fg" id="m2Ring" cx="64" cy="64" r="54"/></svg><b id="m2T" role="timer" aria-label="Time left">15:00</b></div>
+     <div><p style="margin:0 0 8px"><b>Started at: </b><span id="m2Start" class="num">Not started yet</span></p>
+      <div class="row"><button class="button" data-m2="tToggle" id="m2TBtn" type="button">Start 15 minutes</button><button class="buttonalt" data-m2="tReset" type="button">Reset</button></div>
+      <p class="msg" id="m2TMsg"></p></div>
+    </div>
+    <div id="m2After" hidden>
+     <label style="display:flex;gap:8px;align-items:center;min-height:44px;margin-top:16px;font-weight:700"><input type="checkbox" id="m2Done" style="width:20px;height:20px;accent-color:#FF7A00"> I did it</label>
+     <div class="rng"><div class="t"><label for="m2A"><b>After doing it: how anxious are you?</b></label><span class="num" id="m2AV">5</span></div><input type="range" id="m2A" min="0" max="10" value="5"><div class="e"><span>0 calm</span><span>10 very anxious</span></div></div>
+     <label class="lbl" for="m2Became" style="margin-top:8px">Now the situation is:</label>
+     <input class="field" id="m2Became" maxlength="80" placeholder="e.g. The slides have a title page">
+    </div>
+   </section>
+
+   <div class="row mt"><button class="button" data-m2="save" type="button">Save this one</button><button class="buttonalt" data-m2="reset" type="button">Start a new one</button></div>
+   <div class="err" id="m2Err" role="alert"></div>
+
+   <article class="m2card" id="m2Card" aria-label="Today’s calm-down card">
+    <div class="hd"><span>Calm-down card</span><span class="num" id="m2CDate"></span></div>
+    <div class="bd"><dl style="margin:0" id="m2CBody"></dl></div>
+   </article>
+   <div class="row mt">
+    <button class="button sm" data-m2="copy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Copy the text</button>
+    <button class="buttonalt sm" data-m2="img" type="button"><svg class="ic" aria-hidden="true"><use href="#i-img"/></svg>Save as image</button>
+    <button class="buttonalt sm" data-m2="print" type="button"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>Print this</button>
+    <button class="buttonalt sm" data-m2="toFive" type="button"><svg class="ic" aria-hidden="true"><use href="#i-path"/></svg>Put this move into the 5-Minute Sort</button>
+   </div>
+   <div class="msg" id="m2Msg" role="status" aria-live="polite"></div>
+   <div class="shot" id="m2Shot"></div>
+
+   <h4 style="margin-top:40px">My past cards</h4>
+   <p class="hint" style="margin:8px 0 0">Stored only in this device’s browser. If you change device or clear browsing data it will be gone, so use “Copy the text” above when you want a backup.</p>
+   <div class="stats" id="m2Stats"></div>
+   <ul class="loglist" id="m2Log"></ul>
+   <div class="row mt"><button class="buttonalt sm" data-m2="clearLog" type="button" id="m2Clear" hidden>Clear my records…</button></div>
+
+   <p class="hint" style="margin:32px 0 0">A problem doesn’t shrink because you keep thinking about it. It gets solvable once you take it apart.<br>I’m Mango. I design AI-assisted one-person businesses.</p>
+  </div>
+</div></div></section></main>
+<footer class="tf"><p>Free to use. What you type stays in your browser and is never uploaded. <a class="textlink" href="https://kenplus.tw">kenplus.tw</a> (site in Chinese)</p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="Your question is copied. Paste it in LINE to send.";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/en/m2.js"></script>
+</body></html>
