@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 分工試算</title><meta name="description" content="列出一週的例行工作，看哪一件先交給 AI，哪些自己留著。"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="split"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">時光整理所 × Reality-OS 免費工具包</a><a class="lang" href="../en/03-split.html" lang="en">English</a></header>
+<main id="main"><section class="phead tool"><div class="wrap"><h1>AI × 自動化</h1><p>讓人與 AI 分工協作：重複的工作交給系統，關鍵的判斷留給人。</p><div class="grab"><b>從貼文或影片來的？</b><span><a class="button" href="#res">直接拿 #03 免費資源</a></span></div></div></section>
+<section class="toolpage" id="tool"><div class="wrap"><div class="hubtool" id="split" data-tool="split">
+<div class="ht-top"><h2>AI 分工試算</h2><button class="buttonalt sm" type="button" data-act="example">看範例</button></div>
+<p class="hint">列出你一週會重複做的事。分類選最接近的：</p>
+<ul class="kinds"><li><b>A 靠我判斷</b>　留給自己</li><li><b>B 規則清楚，但要檢查</b>　AI 初稿，人審核</li><li><b>C 只是搬資料</b>　交給固定流程</li><li><b>D 其實可以不做</b>　直接停掉</li></ul>
+<div id="sRows" class="rows"></div><button class="buttonalt sm" type="button" data-act="add">加一件工作</button>
+<details class="res"><summary>調整估算假設</summary><div class="two"><label>B 類可以省下（%）<input class="field" type="number" id="sB" min="0" max="100"></label><label>C 類可以省下（%）<input class="field" type="number" id="sC" min="0" max="100"></label><label>設定要花幾小時<input class="field" type="number" id="sSet" min="0" step="0.5"></label><label>工具月費（元）<input class="field" type="number" id="sFee" min="0"></label><label>你的一小時值多少（元）<input class="field" type="number" id="sRate" min="0"></label></div><p class="hint">預設 B 省 40%、C 省 80%，是方便開始的假設，不是實測。跑過一週後，換成你自己的數字。</p></details>
+<div class="outbox" id="sOut" aria-live="polite"></div>
+<div class="row mt"><button class="button" type="button" data-act="copyPrompt">複製第一件的 AI 交辦單</button><button class="buttonalt" type="button" data-act="copy">複製結果</button><button class="buttonalt" type="button" data-act="toFive">第一件放進今天</button></div>
+<p class="msg" data-msg role="status"></p></div>
+</div></section>
+<section id="res"><div class="wrap"><h2>#03 免費資源</h2><div class="layers"><div><b>第一層｜人來決定</b><small>約 20% 工時</small><p>決定要解決什麼、採取什麼立場；完成後逐字確認事實與語氣。</p></div><div><b>第二層｜AI 協助</b><small>約 50% 工時</small><p>你先定大綱，AI 在範圍內檢查、摘要、提出反對意見。</p></div><div><b>第三層｜自動搬運</b><small>約 30% 工時</small><p>複製貼上、改檔名、填試算表，交給固定流程。</p></div></div><p class="hint">比例是規劃時的參考起點，不是測量結果。</p><div class="hubres"><div><h3>可下載的檔案</h3><ul class="files"><li><a href="../files/zh/03-a-workflow-check.xlsx" download><b>#03-A 流程診斷表（Excel）</b><small>自動算優先順序與風險</small></a></li><li><a href="../files/zh/03-a-workflow-check.pdf" target="_blank" rel="noopener"><b>#03-A 流程診斷表（PDF）</b><small>印出來用手寫</small></a></li><li><a href="../files/zh/03-b-three-layers.pdf" target="_blank" rel="noopener"><b>#03-B 三層分工圖（PDF）</b><small>人與機器的界線，1 頁</small></a></li><li><a href="../files/zh/03-c-before-ai-checklist.pdf" target="_blank" rel="noopener"><b>#03-C 導入前檢核清單（PDF）</b><small>1 頁</small></a></li></ul></div><div class="card chk" data-check="c03"><h3>#03-C 導入新工具前 90 秒檢查</h3><label><input type="checkbox"><span><b>已經手動跑通</b><small>不用 AI 也有固定步驟，並且手動完成 3 次以上。</small></span></label><label><input type="checkbox"><span><b>保留人工審核</b><small>對外的內容與商務文件，發出前一定有人看過。</small></span></label><label><input type="checkbox"><span><b>知道怎麼取消、怎麼把資料帶走</b><small>付費前先找到取消按鈕和匯出功能。</small></span></label><label><input type="checkbox"><span><b>有真人客服</b><small>出問題時知道找誰，先問一題試試回覆速度。</small></span></label><label><input type="checkbox"><span><b>對外內容的連結與編號已確認</b><small>社群正文不放跳轉網址，指引編號全部一致。</small></span></label><p class="msg" role="status"></p><button class="buttonalt sm" type="button" data-check-reset>全部重來</button></div></div><p class="note">卡在哪一步？<a class="textlink" href="https://lin.ee/WicJl7c" data-line="我在用 #03 AI 分工試算，卡在：" target="_blank" rel="noopener noreferrer">在 LINE 問芒果</a></p></div></section></main>
+<footer class="tf"><p>免費使用。內容只留在你的瀏覽器，不會上傳。　<a class="textlink" href="https://kenplus.tw">kenplus.tw</a></p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="已複製你的問題，到 LINE 貼上就能送出。";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/zh/hub.js"></script>
+</body></html>

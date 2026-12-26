@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>選項比較</title><meta name="description" content="兩三個選項選不下去時，把在乎的事打分數，看出目前最高分和差多少。"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="decide"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">時光整理所 × Reality-OS 免費工具包</a><a class="lang" href="../en/01-decide.html" lang="en">English</a></header>
+<main id="main"><section class="phead tool"><div class="wrap"><h1>從混亂到清晰</h1><p>先看清現況與真正重要的事，再決定下一步。選完還會提醒你回來看：當時的判斷準不準。</p><div class="grab"><b>從貼文或影片來的？</b><span><a class="button" href="#res">直接拿 #01 免費資源</a></span></div></div></section>
+<section class="toolpage" id="tool"><div class="wrap"><div class="hubtool" id="decide" data-tool="decide">
+<div class="ht-top"><h2>選項比較表</h2><button class="buttonalt sm" type="button" data-act="example">看範例</button></div>
+<label class="lbl" for="dq">你要決定什麼？</label><input class="field" id="dq" maxlength="80" placeholder="例：要不要接這份新工作">
+<h3>1. 寫下選項</h3><p class="hint">2 到 5 個。可以把「先不動」也當成一個選項。</p><div id="dOpts" class="rows"></div><button class="buttonalt sm" type="button" data-act="addOpt">加一個選項</button>
+<h3>2. 選出在乎的條件，再打分</h3><p class="hint">重要度 1 到 5。每個選項打 0 到 5 分，<b>對你越有利，分數越高</b>。例如越便宜，花費那格分數越高。</p>
+<div class="chipsrow" id="dSug" role="group" aria-label="常用條件"></div><div id="dGrid"></div>
+<div class="wrow"><input class="field" id="dNew" maxlength="20" aria-label="自己寫一個條件" placeholder="自己寫一個條件"><button class="buttonalt sm" type="button" data-act="addCri">加入</button></div>
+<div class="outbox" id="dOut" aria-live="polite"></div>
+<div id="dDecide" hidden><h3>3. 做決定，約好回來看</h3><div class="two"><label>我選<select class="field" id="dPick"></select></label><label>這個決定可以反悔嗎？<select class="field" id="dRev"><option value="easy">容易反悔</option><option value="hard">很難反悔</option></select></label></div><div class="tipbox" id="dTip"></div>
+<label id="dWhyL" hidden>你選的不是最高分，因為<input class="field" id="dWhy" maxlength="120" placeholder="寫下分數沒算到的原因"></label>
+<div class="two"><label>我預期會發生什麼<input class="field" id="dExp" maxlength="120" placeholder="例：三個月內每週多出兩個晚上"></label><label>第一步，15 分鐘能做的<input class="field" id="dStep" maxlength="60" placeholder="例：寫信約主管談"></label></div>
+<label class="half">哪天回來看結果<input class="field" type="date" id="dDate"></label>
+<div class="row mt"><button class="button" type="button" data-act="save">存下這個決定</button><button class="buttonalt" type="button" data-act="ics">加進行事曆</button><button class="buttonalt" type="button" data-act="copy">複製結果</button><button class="buttonalt" type="button" data-act="print">列印</button><button class="buttonalt" type="button" data-act="toFive">第一步放進今天</button></div></div>
+<p class="msg" data-msg role="status"></p></div>
+</div></section>
+<section id="res"><div class="wrap"><h2>#01 免費資源</h2><div class="hubres"><div><h3>#01-A 現況盤點</h3><p>還說不清楚要決定什麼，先用這三個入口。</p><ul class="files"><li><a href="five-minute.html" download><b>五分鐘整理</b><small>事情太多，先全部倒出來</small></a></li><li><a href="worry.html" download><b>擔心拆解單</b><small>分開事實和還沒發生的擔心</small></a></li></ul><details class="res"><summary>讓 AI 陪你問完 6 題</summary><p>整段貼進你常用的 AI，它會一題一題問，問完幫你分開事實、推測與期待。</p><pre class="prompt" id="p01" tabindex="0">你是一位冷靜、務實的決策整理員。請一次只問我一題，等我回答再問下一題，不要替我做決定，也不要補上我沒說的事。
+
+依序問完這 6 題：
+1. 現在真正發生了什麼？（只說看得到的事：時間、數字、誰說了什麼）
+2. 哪些是事實，哪些是我的推測，哪些是別人的期待？
+3. 這件事裡，我最不想失去的是什麼？
+4. 我真正能動用的時間、錢和人有哪些？
+5. 如果什麼都不做，三個月後會怎樣？
+6. 有哪些選項？包含「先不決定」和「小規模試一次」。
+
+全部問完後，整理成：
+- 事實／推測／期待，三欄分開
+- 用一句話說出真正要決定的問題
+- 2 到 4 個選項，每個附上「可不可以反悔」
+- 3 到 5 個我應該用來比較的條件
+- 你不知道、需要我去確認的事</pre><button class="button sm" type="button" data-copy="p01">複製提示詞</button><span class="msg" role="status"></span></details></div><div><h3>#01-B 選項比較表</h3><p>就是上面這個工具。比較完可以複製結果，或印出來跟家人、同事討論。</p><h3>#01-C 決定回看清單</h3><p>存下的決定會列在「我的整理台」，到了回看日期會自動排到最前面。</p><a class="buttonalt sm" href="desk.html">打開我的整理台</a></div></div><p class="note">卡在哪一步？<a class="textlink" href="https://lin.ee/WicJl7c" data-line="我在用 #01 選項比較表，卡在：" target="_blank" rel="noopener noreferrer">在 LINE 問芒果</a></p></div></section></main>
+<footer class="tf"><p>免費使用。內容只留在你的瀏覽器，不會上傳。　<a class="textlink" href="https://kenplus.tw">kenplus.tw</a></p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="已複製你的問題，到 LINE 貼上就能送出。";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/zh/hub.js"></script>
+</body></html>

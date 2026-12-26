@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三層定價試算</title><meta name="description" content="算出底價、每小時實得，和每月要賣幾份才達標。"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="price"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">時光整理所 × Reality-OS 免費工具包</a><a class="lang" href="../en/05-price.html" lang="en">English</a></header>
+<main id="main"><section class="phead tool"><div class="wrap"><h1>成熟系統＋個人價值</h1><p>不必從零發明市場，也不必複製別人的人生。先算清楚每個價格留下多少，再決定賣什麼。</p><div class="grab"><b>從貼文或影片來的？</b><span><a class="button" href="../files/zh/05-starter-kit.pdf">直接拿起步包 PDF</a><a class="buttonalt" href="#res">複製提示詞、打勾檢查</a></span></div></div></section>
+<section class="toolpage" id="tool"><div class="wrap"><div class="hubtool" id="price" data-tool="price">
+<div class="ht-top"><h2>三層定價試算</h2><button class="buttonalt sm" type="button" data-act="example">看範例</button></div>
+<label class="lbl" for="pName">你要賣什麼？</label><input class="field" id="pName" maxlength="60" placeholder="例：小套房收納規劃">
+<div class="two"><label>每小時至少想賺（元）<input class="field" type="number" id="pRate" min="0" inputmode="numeric"></label><label>平台與金流手續費（%）<input class="field" type="number" id="pFee" min="0" max="90" step="0.1"></label><label>每月固定成本（元）<input class="field" type="number" id="pFix" min="0" inputmode="numeric"></label><label>每月想留下多少（元）<input class="field" type="number" id="pGoal" min="0" inputmode="numeric"></label></div>
+<label>同類商品的價格，用逗號分開<input class="field" id="pMkt" placeholder="例：590, 990, 2500"></label>
+<h3>三種賣法</h3><p class="hint">時數算每賣一份你要多花的時間。做一次就能一直賣的，填 0 或很小的數字。</p><div id="pRows" class="rows"></div>
+<div class="outbox" id="pOut" aria-live="polite"></div>
+<div class="row mt"><button class="button" type="button" data-act="toRemix">帶著商品去寫內容</button><button class="buttonalt" type="button" data-act="copy">複製結果</button></div>
+<p class="msg" data-msg role="status"></p></div>
+</div></section>
+<section id="res"><div class="wrap"><h2 id="kit">#05 微創新起步包</h2><p>從影片或貼文來的，要拿的就是這三樣：先做 90 秒檢查表，四題都過再填畫布，最後用提示詞拆解。</p><div class="hubres"><div><ul class="files"><li><a href="../files/zh/05-starter-kit.pdf" target="_blank" rel="noopener"><b>起步包 PDF（三樣都在裡面）</b><small>可直接打勾、打字或印出來</small></a></li></ul><details class="res"><summary>商業微創新拆解診斷提示詞</summary><p>整段貼進你常用的 AI，再把同行的產品介紹貼在後面。</p><pre class="prompt" id="p05k" tabindex="0">你是一位擁有二十年商業戰略與精實創業經驗的「微創新架構師」。你的核心任務是協助使用者拆解市場上已經驗證成功的商業案例、內容爆款或軟體產品，並找出成本極低、風險極小但具備 10% 明顯體感的微創新改良點，堅決阻止使用者從零發明輪子。
+
+請依循以下診斷架構進行深度拆解：
+
+1. 【核心底層需求識別】
+* 該標的解決了目標受眾的哪一項不可逆剛需？（例如：節省時間、消除焦慮、降低決策成本、身份認同）
+* 該標的之所以能跑通，其最核心的「最小可行性閉環」是什麼？
+2. 【現有方案的痛點與過度設計檢驗】
+* 既有方案中，有哪些功能是 80% 用戶根本不需要但推高了成本的？
+* 用戶在使用既有方案時，在哪個環節會產生抱怨、挫折感或流失？（例如：介面太複雜、交付格式不便攜、售後無人回應）
+3. 【10% 低成本微創新突圍點規劃】
+* 請基於以下四個維度，各給出 1-2 個僅需微調即可形成差異化的執行建議：
+  a. 場景重組：換一個垂直場景或極端目標人群。
+  b. 交付升級：改變交付介面（例如：從厚重電子書改為一鍵複製之防呆表）。
+  c. 摩擦力消除：簡化前置操作步驟，讓反饋時間減半。
+  d. 認知重塑：採用完全不同的包裝角度或直白語言切入。
+4. 【防造輪子警示與 7 天驗證計劃】
+* 嚴厲指出該微創新方案中可能存在的「假想需求」陷阱。
+* 設計一個不需要寫代碼、不需要大量庫存、7 天內即可驗證受眾付費意願的極簡測試閉環。
+
+請以清晰、客觀、高密度結構化輸出，語氣專業果斷，直指商業本質。</pre><button class="button sm" type="button" data-copy="p05k">複製提示詞</button><span class="msg" role="status"></span></details></div><div class="card chk" data-check="c05"><h3>啟動微創新前 90 秒防呆檢查表</h3><label><input type="checkbox"><span><b>需求是真的嗎</b><small>市場上已經有同行靠它賺到錢，或拿到大量付費驗證。</small></span></label><label><input type="checkbox"><span><b>只改 10% 嗎</b><small>只調整流程或交付形式，沒有重寫底層。</small></span></label><label><input type="checkbox"><span><b>路只有一條嗎</b><small>所有宣傳都指向同一個入口、同一個編號。</small></span></label><label><input type="checkbox"><span><b>素材乾淨嗎</b><small>圖片、影片、音樂都是自己做的，或授權清楚。</small></span></label><p class="msg" role="status"></p><button class="buttonalt sm" type="button" data-check-reset>全部重來</button></div></div>
+<h2>#05 免費資源</h2><div class="hubres"><div><details class="res"><summary>#05-A 個人價值盤點提示詞</summary><p>AI 一題一題問，最後整理成「能力、證據、誰需要、最小成品」。</p><pre class="prompt" id="p05a" tabindex="0">你是一位個人價值盤點員。請一次只問我一題，問完再整理，不要誇大我的能力，也不要編造成果。
+
+依序問：
+1. 過去一年，別人主動來找你幫忙的是哪些事？（舉 3 次真實的例子）
+2. 哪些事你做起來不太費力，別人卻覺得難？
+3. 你已經做好、可以直接拿給別人看的東西有哪些？
+4. 誰已經信任你？你可以直接聯絡到哪些人？
+5. 每週真正能拿出來的時間有幾小時？
+6. 有什麼事，給再多錢你也不做？
+
+最後整理成一張表：能力｜證據（真實發生過的事）｜誰需要｜可以先做出的最小成品。沒有證據的項目，標成「待確認」。</pre><button class="button sm" type="button" data-copy="p05a">複製提示詞</button><span class="msg" role="status"></span></details><details class="res"><summary>#05-B 成熟商業模式拆解與重組提示詞</summary><p>把競品的價格與真實評論貼進去，重組成符合你條件的版本。</p><pre class="prompt" id="p05b" tabindex="0">我想拆解一個已經有人付錢的商業模式，再重組成適合我的版本。
+
+我要拆解的對象：【填品牌或商品名】
+它的公開價格：【填價格與方案】
+我讀到的 5 則真實評論：【直接貼上】
+我的條件：每週【 】小時、可用資源【 】、不願意做的事【 】
+
+請分五段回答：
+1. 它替客人解決的是哪一件事？客人原本用什麼辦法應付？
+2. 它怎麼收錢、怎麼交付、怎麼讓客人再回來？
+3. 評論裡重複出現的不滿是什麼？引用我貼上的原句。
+4. 哪些做法我可以借用，哪些需要它的規模才做得到？
+5. 用我的條件重組出 2 個版本，各附：賣給誰、交付什麼、怎麼收費、第一個要驗證的假設。
+
+只能根據我貼的資料推論。推測的地方寫「推測」，資料不夠就直接說不夠。</pre><button class="button sm" type="button" data-copy="p05b">複製提示詞</button><span class="msg" role="status"></span></details><h3>#05-C 產品階梯與定價</h3><p>就是上面的三層定價試算。</p></div>
+<div class="card" id="funnel"><h3>#05-D 成交路徑檢查</h3><p class="hint">填上個月的真實數字，看哪一段最值得先修。</p><div class="fgrid"><label>看到的人<input class="field" type="number" min="0" inputmode="numeric" data-f="f0"></label><label>開口詢問<input class="field" type="number" min="0" inputmode="numeric" data-f="f1"></label><label>付款<input class="field" type="number" min="0" inputmode="numeric" data-f="f2"></label><label>順利交付<input class="field" type="number" min="0" inputmode="numeric" data-f="f3"></label><label>回購或介紹<input class="field" type="number" min="0" inputmode="numeric" data-f="f4"></label></div><div id="funnelOut" aria-live="polite"></div></div></div><p class="note">卡在哪一步？<a class="textlink" href="https://lin.ee/WicJl7c" data-line="我在用 #05 三層定價試算，卡在：" target="_blank" rel="noopener noreferrer">在 LINE 問芒果</a></p></div></section></main>
+<footer class="tf"><p>免費使用。內容只留在你的瀏覽器，不會上傳。　<a class="textlink" href="https://kenplus.tw">kenplus.tw</a></p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="已複製你的問題，到 LINE 貼上就能送出。";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/zh/hub.js"></script>
+</body></html>

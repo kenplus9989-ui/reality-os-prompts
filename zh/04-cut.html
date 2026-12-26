@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>切入點檢查</title><meta name="description" content="想做一個題目前，先看有沒有人付錢、你要服務誰。"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="cut"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">時光整理所 × Reality-OS 免費工具包</a><a class="lang" href="../en/04-cut.html" lang="en">English</a></header>
+<main id="main"><section class="phead tool"><div class="wrap"><h1>市場洞察與商業研究</h1><p>已經有人付錢的市場，才有真的需求。從別人的評論裡，找到你能做得更好的那一小塊。</p><div class="grab"><b>從貼文或影片來的？</b><span><a class="button" href="#res">直接拿 #04 免費資源</a></span></div></div></section>
+<section class="toolpage" id="tool"><div class="wrap"><div class="hubtool" id="cut" data-tool="cut">
+<div class="ht-top"><h2>切入點檢查</h2><button class="buttonalt sm" type="button" data-act="example">看範例</button></div>
+<label class="lbl" for="cMk">你想切入哪個市場？</label><input class="field" id="cMk" maxlength="60" placeholder="例：居家收納">
+<h3>1. 三個已經在賺錢的競品</h3><p class="hint">不用找名字一樣的，找解決同一件事的。負評直接抄原句最準。</p><div id="cRows" class="rows"></div><button class="buttonalt sm" type="button" data-act="add">再加一個競品</button>
+<h3>2. 你的三層縮小</h3><label>只服務哪一種人<input class="field" id="cWho" maxlength="60" placeholder="例：剛搬進小套房的租屋族"></label><label>7 天內給他什麼成果<input class="field" id="cGive" maxlength="60" placeholder="例：一張照著買的收納清單"></label><label>為什麼他會信你<input class="field" id="cMe" maxlength="80" placeholder="例：我自己住過五間小套房"></label><label>去哪裡直接找到這些人<input class="field" id="cPlace" maxlength="60" placeholder="例：租屋社團、學校宿舍群組"></label>
+<div class="outbox" id="cOut" aria-live="polite"></div>
+<div class="row mt"><button class="button" type="button" data-act="toPrice">帶著競品價格去定價</button><button class="buttonalt" type="button" data-act="copyPrompt">複製成 AI 分析提示詞</button><button class="buttonalt" type="button" data-act="copy">複製結果</button></div>
+<p class="msg" data-msg role="status"></p></div>
+</div></section>
+<section id="res"><div class="wrap"><h2>#04 免費資源</h2><div class="hubres"><div><details class="res"><summary>#04-A 錯位定位診斷提示詞</summary><p>整段貼進 AI，照它的提問一題一題回答。</p><pre class="prompt" id="p04" tabindex="0"># 角色與任務
+你是一位具備十年商業策略與小團隊戰略顧問經驗的「市場錯位競爭專家」。你的專長是幫助一人創作者與小型商業團隊，在已經高度成熟、看似被大公司與頭部網紅佔據的「紅海大市場」中，找到被忽視的縫隙需求，打造具備定價權的「錯位利基產品」。
+
+# 背景原則
+1. 大市場才有大需求，完全沒人做的領域 99% 是偽需求。
+2. 小團隊千萬不能與巨頭比拼資源、比拼全面性、比拼低價。
+3. 破局的唯一路徑是：極度縮小服務半徑、極度聚焦特定非主流人群、提供極度具體的交付結果。
+
+# 執行流程
+請依序引導我完成以下四個步驟的診斷。請先問我第 1 題，等我回答後，再進行深度追問與分析，切勿一次吐出所有內容：
+
+## 步驟一：成熟賽道盤點
+請詢問我：「你目前最想切入的領域是什麼？這個領域中目前公認最強的 2 到 3 個頭部品牌或標竿人物是誰？」
+
+## 步驟二：大玩家盲區掃描
+根據我的回答，請幫我分析：
+1. 這些大玩家為了維持大眾化規模，必須放棄照顧哪群少數人？
+2. 這些大玩家的產品中，有哪些地方因為「標準化」而導致用戶體驗過度繁瑣或無法落地？
+3. 在相關社群的差評與吐槽中，最常出現的「未被滿足的痛點」是什麼？
+
+## 步驟三：三層錯位重組（核心分析）
+請為我生成 3 個具體的錯位定位方案，每個方案必須包含：
+- 受眾維度錯位：把主流大眾縮小到哪一個特定情境族群？（例如：不是「教所有人健身」，而是「專門幫助久坐工程師改善肩頸酸痛的極簡伸展」）
+- 交付維度錯位：把大而全的課程或服務，縮減成哪種能在 7 天內看見成果的微型交付？
+- 信任維度錯位：個人背景如何轉化為該族群專屬的親和力與共鳴點？
+
+## 步驟四：第一張訂單路徑
+針對最可行的那個方案，列出接下來 7 天內，如何不花任何廣告費、不架設複雜網站，直接向目標族群驗證購買意願的 3 個具體行動步驟。</pre><button class="button sm" type="button" data-copy="p04">複製提示詞</button><span class="msg" role="status"></span></details><h3>可下載的檔案</h3><ul class="files"><li><a href="../files/zh/04-a-prompt.txt" download><b>#04-A 提示詞（文字檔）</b><small>完整版</small></a></li><li><a href="../files/zh/04-b-checklist.pdf" target="_blank" rel="noopener"><b>#04-B 切入前檢查清單（PDF）</b><small>1 頁</small></a></li><li><a href="../files/zh/04-c-matrix.pdf" target="_blank" rel="noopener"><b>#04-C 三層拆解矩陣（PDF）</b><small>1 頁，可手寫</small></a></li></ul></div><div class="card chk" data-check="c04"><h3>#04-B 切入前 90 秒檢查</h3><label><input type="checkbox"><span><b>競爭者</b><small>已經有至少 3 個穩定賺錢的競品。完全沒有的話，先懷疑需求是不是真的。</small></span></label><label><input type="checkbox"><span><b>大公司的盲區</b><small>這個角度大公司不想做，或因為規模做不來。</small></span></label><label><input type="checkbox"><span><b>付費的人</b><small>10 秒內說得出第一批客人是誰，也知道去哪裡找到他們。</small></span></label><label><input type="checkbox"><span><b>短期成果</b><small>短時間內解決一件具體的事，沒有包山包海。</small></span></label><label><input type="checkbox"><span><b>導流與編號</b><small>文案、影音口白裡的編號一致，連結都收到同一個中樞頁。</small></span></label><p class="msg" role="status"></p><button class="buttonalt sm" type="button" data-check-reset>全部重來</button></div></div><p class="note">卡在哪一步？<a class="textlink" href="https://lin.ee/WicJl7c" data-line="我在用 #04 切入點檢查，卡在：" target="_blank" rel="noopener noreferrer">在 LINE 問芒果</a></p></div></section></main>
+<footer class="tf"><p>免費使用。內容只留在你的瀏覽器，不會上傳。　<a class="textlink" href="https://kenplus.tw">kenplus.tw</a></p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="已複製你的問題，到 LINE 貼上就能送出。";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/zh/hub.js"></script>
+</body></html>

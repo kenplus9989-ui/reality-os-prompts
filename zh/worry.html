@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M2 降噪單</title><meta name="description" content="把事實和還沒發生的擔心分開，留下一個 15 分鐘動作。"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="m2"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">時光整理所 × Reality-OS 免費工具包</a><a class="lang" href="../en/worry.html" lang="en">English</a></header>
+<main id="main">
+<section class="phead tool"><div class="wrap"><h1>腦袋停不下來，先降噪</h1><p>照順序寫完三層：事實、腦補、唯一可控條件。寫的內容只留在這台裝置。</p></div></section>
+<section class="toolpage"><div class="wrap">  <div class="m2" id="m2">
+   <div class="m2-top">
+    <div><div class="eyebrow">M2 · NOISE REDUCTION</div>
+     <h2 style="font-size:clamp(22px,3vw,30px);margin:8px 0">擔心拆解單</h2>
+     <p class="sub" style="margin:0">腦袋千頭萬緒的時候，照順序寫完三層，就能看清真正卡住的地方。</p></div>
+    <div class="m2-prog" aria-live="polite"><span class="m2-dot" id="d1"></span><span class="m2-dot" id="d2"></span><span class="m2-dot" id="d3"></span><span id="m2ProgT">已完成 0 / 3 層</span></div>
+   </div>
+
+   <label class="lbl" for="m2Topic">今天腦袋裡最亂的一件事</label>
+   <input class="field" id="m2Topic" maxlength="80" placeholder="例：下週的簡報還沒開始">
+
+   <section class="layer" id="L1">
+    <div class="lh"><span class="ln">1</span><div><h4>第一層｜客觀事實</h4><p>現在真正發生了什麼？</p></div></div>
+    <p class="tip">把形容詞和心情全部拿掉，只寫手機拍得到的畫面：時間、數字、已經完成多少。</p>
+    <div class="ex"><div><small>以前寫</small>我進度嚴重落後、完蛋了</div><div class="arrow" aria-hidden="true">→</div><div><small>改成寫</small>距離截止還有3天，目前完成30%</div></div>
+    <label class="lbl" for="m2Fact" style="margin-top:0">我的事實</label>
+    <textarea id="m2Fact" placeholder="距離＿＿還有＿＿，目前完成＿＿"></textarea>
+    <div class="lint" id="m2Lint" aria-live="polite"></div>
+    <p class="hint" style="margin:8px 0 0">提示由簡單的字詞規則產生，只是參考，寫什麼由你決定。</p>
+   </section>
+
+   <section class="layer" id="L2">
+    <div class="lh"><span class="ln">2</span><div><h4>第二層｜劃掉腦補</h4><p>哪些是還沒發生的擔心？</p></div></div>
+    <p class="tip">「萬一……」「如果……」「別人會不會……」通通寫在這裡，然後把整格框起來放旁邊。不是不管它，是今天先不替還沒發生的事提前買單。</p>
+    <div class="wrow"><input class="field" id="m2W" aria-label="還沒發生的擔心" maxlength="60" placeholder="例：萬一客戶不滿意怎麼辦"><button class="button sm" data-m2="addW" type="button">加入</button></div>
+    <div class="wchips" id="m2Chips" role="group" aria-label="擔心清單，點一下劃掉"></div>
+    <div class="row"><label style="font-size:14px;display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="m2NoW" style="width:20px;height:20px;accent-color:#FF7A00"> 這次沒有腦補，直接往下</label></div>
+    <div class="sidebox" id="m2Side" hidden><p><b>放旁邊的擔心</b>　<span id="m2SideN"></span></p><ul id="m2SideL"></ul></div>
+   </section>
+
+   <section class="layer" id="L3">
+    <div class="lh"><span class="ln">3</span><div><h4>第三層｜唯一可控條件</h4><p>我現在能動手改的 1 個點</p></div></div>
+    <p class="tip">看著第一層的事實問自己：「如果現在只花 15 分鐘，哪一個動作能讓現況往前推一格？」只寫 1 個。</p>
+    <label class="lbl" for="m2Act" style="margin-top:0">15 分鐘動作</label>
+    <input class="field" id="m2Act" maxlength="60" placeholder="例：把簡報第一頁的標題寫出來">
+    <div class="lint" id="m2ActLint" aria-live="polite"></div>
+    <div class="rng"><div class="t"><label for="m2B"><b>寫之前，焦慮有幾格？</b></label><span class="num" id="m2BV">5</span></div><input type="range" id="m2B" min="0" max="10" value="5"><div class="e"><span>0 很平靜</span><span>10 很焦慮</span></div></div>
+    <div class="act">
+     <div class="ring"><svg viewBox="0 0 128 128" aria-hidden="true"><circle class="bg" cx="64" cy="64" r="54"/><circle class="fg" id="m2Ring" cx="64" cy="64" r="54"/></svg><b id="m2T" role="timer" aria-label="剩餘時間">15:00</b></div>
+     <div><p style="margin:0 0 8px"><b>開始時間：</b><span id="m2Start" class="num">尚未開始</span></p>
+      <div class="row"><button class="button" data-m2="tToggle" id="m2TBtn" type="button">開始 15 分鐘</button><button class="buttonalt" data-m2="tReset" type="button">重來</button></div>
+      <p class="msg" id="m2TMsg"></p></div>
+    </div>
+    <div id="m2After" hidden>
+     <label style="display:flex;gap:8px;align-items:center;min-height:44px;margin-top:16px;font-weight:700"><input type="checkbox" id="m2Done" style="width:20px;height:20px;accent-color:#FF7A00"> 我做完了</label>
+     <div class="rng"><div class="t"><label for="m2A"><b>做完後，焦慮有幾格？</b></label><span class="num" id="m2AV">5</span></div><input type="range" id="m2A" min="0" max="10" value="5"><div class="e"><span>0 很平靜</span><span>10 很焦慮</span></div></div>
+     <label class="lbl" for="m2Became" style="margin-top:8px">做完後，現況變成：</label>
+     <input class="field" id="m2Became" maxlength="80" placeholder="例：簡報有了第一頁標題">
+    </div>
+   </section>
+
+   <div class="row mt"><button class="button" data-m2="save" type="button">存下這次降噪</button><button class="buttonalt" data-m2="reset" type="button">重新開一張</button></div>
+   <div class="err" id="m2Err" role="alert"></div>
+
+   <article class="m2card" id="m2Card" aria-label="今日降噪卡">
+    <div class="hd"><span>M2 降噪卡</span><span class="num" id="m2CDate"></span></div>
+    <div class="bd"><dl style="margin:0" id="m2CBody"></dl></div>
+   </article>
+   <div class="row mt">
+    <button class="button sm" data-m2="copy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>複製文字</button>
+    <button class="buttonalt sm" data-m2="img" type="button"><svg class="ic" aria-hidden="true"><use href="#i-img"/></svg>存成圖片</button>
+    <button class="buttonalt sm" data-m2="print" type="button"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>列印這張</button>
+    <button class="buttonalt sm" data-m2="toFive" type="button"><svg class="ic" aria-hidden="true"><use href="#i-path"/></svg>把這個動作放進五分鐘整理</button>
+   </div>
+   <div class="msg" id="m2Msg" role="status" aria-live="polite"></div>
+   <div class="shot" id="m2Shot"></div>
+
+   <h4 style="margin-top:40px">我的降噪紀錄</h4>
+   <p class="hint" style="margin:8px 0 0">只存在這台裝置的瀏覽器裡。換裝置或清除瀏覽資料就會不見，需要時用上面的「複製文字」自己備份。</p>
+   <div class="stats" id="m2Stats"></div>
+   <ul class="loglist" id="m2Log"></ul>
+   <div class="row mt"><button class="buttonalt sm" data-m2="clearLog" type="button" id="m2Clear" hidden>清除紀錄…</button></div>
+
+   <p class="hint" style="margin:32px 0 0">問題不會因為「一直想」而變小，但會因為「被拆開」而變得可以解決。<br>我是芒果，做 AI 一人事業營運設計。</p>
+  </div>
+</div></div></section></main>
+<footer class="tf"><p>免費使用。內容只留在你的瀏覽器，不會上傳。　<a class="textlink" href="https://kenplus.tw">kenplus.tw</a></p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="已複製你的問題，到 LINE 貼上就能送出。";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/zh/m2.js"></script>
+</body></html>

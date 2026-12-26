@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小店 LINE 健檢</title><meta name="description" content="看出店裡的 LINE 官方帳號缺了哪些設定，並試算月費（台灣方案）。"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/components.css"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="../assets/line-checkup.css"><link rel="stylesheet" href="../assets/toolkit.css"></head>
+<body data-tool="line"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC257"/><stop offset="55%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#FF5A00"/></linearGradient>
+ <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="45%" stop-color="#FFE8A8"/><stop offset="100%" stop-color="#FFC257"/></radialGradient>
+</defs>
+<symbol id="brand-symbol" viewBox="0 0 400 400">
+ <path d="M72,191 A128,128 0 0 1 328,191" fill="none" stroke="#FF7A00" stroke-width="16" stroke-linecap="round"/>
+ <line x1="148.3" y1="151.2" x2="85.4" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="156.7" y1="136.1" x2="103.9" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="169.2" y1="124.4" x2="131.8" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="183.9" y1="117.4" x2="164.3" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="200" y1="115" x2="200" y2="48" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="216.1" y1="117.4" x2="235.7" y2="53.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="230.8" y1="124.4" x2="268.2" y2="68.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="243.3" y1="136.1" x2="296.1" y2="94.9" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/><line x1="251.7" y1="151.2" x2="314.6" y2="128.3" stroke="#FF7A00" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="200" cy="178" r="48" fill="url(#sunGrad)"/>
+ <path d="M58,204 Q200,244 342,204 L320,300 Q283,342 230,356 Q154,364 82,300 Z" fill="url(#orangeGrad)"/>
+ <path d="M199,207 C235,224 221,240 186,249 C150,259 152,278 190,288 C229,298 250,322 254,354 L205,356 C202,327 183,316 154,307 C112,293 113,269 153,252 C184,239 183,226 166,217 Z" fill="#FFFFFF"/>
+ <path d="M76,204 Q200,224 324,204" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+</symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+<symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-path" viewBox="0 0 24 24"><path d="M4 20c6 0 4-8 10-8s2-8 6-8"/></symbol>
+</svg>
+<header class="th"><a href="index.html">時光整理所 × Reality-OS 免費工具包</a><a class="lang" href="../en/line-checkup.html" lang="en">English</a></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+ <div class="eyebrow">免費工具 · 給開店的老闆</div>
+ <h1>3 分鐘小店 LINE 健檢：<br>你一個月花幾小時在回重複訊息？</h1>
+ <p class="muted">回答 10 題，馬上取得：健檢分數、每月可省下的時數、可能漏掉的營收，以及 <b>3 個今天就能自己改的設定</b>。不用留資料也能看結果。</p>
+</div></div>
+
+<div class="wrap" id="quiz">
+ <div class="prog" aria-hidden="true"><i id="bar"></i></div><div class="small" id="pct">0 / 10</div>
+ <form id="qf" onsubmit="return false">
+  <div class="q"><b><span class="n">1</span>你的行業</b><select name="ind" id="ind" aria-label="你的行業">
+   <option value="beauty">美髮、美甲、美睫、美容</option><option value="food">餐飲、甜點、外帶</option><option value="edu">補習班、才藝、課程</option><option value="clinic">診所、物理治療、身心科行政</option><option value="studio">工作室、攝影、設計、接案</option><option value="retail">零售、選物、網拍</option><option value="stay">民宿、旅宿、露營</option><option value="other">其他服務業</option></select></div>
+  <div class="q"><b><span class="n">2</span>LINE 官方帳號一天大約收到幾則訊息？</b><div class="opts" data-q="msgs">
+   <label><input type="radio" name="msgs" value="5"><span>10 則以下</span></label><label><input type="radio" name="msgs" value="20"><span>10–30 則</span></label><label><input type="radio" name="msgs" value="50"><span>30–80 則</span></label><label><input type="radio" name="msgs" value="120"><span>80 則以上</span></label></div></div>
+  <div class="q"><b><span class="n">3</span>其中有多少是重複的問題？（價格、營業時間、地址、怎麼預約）</b><div class="opts" data-q="rep">
+   <label><input type="radio" name="rep" value=".3"><span>大約三成</span></label><label><input type="radio" name="rep" value=".5"><span>大約一半</span></label><label><input type="radio" name="rep" value=".7"><span>七成以上</span></label><label><input type="radio" name="rep" value=".4"><span>不確定</span></label></div></div>
+  <div class="q"><b><span class="n">4</span>客人傳訊息後，平均多久得到回覆？</b><div class="opts" data-q="resp">
+   <label><input type="radio" name="resp" value="0"><span>10 分鐘內</span></label><label><input type="radio" name="resp" value="1"><span>1 小時內</span></label><label><input type="radio" name="resp" value="2"><span>半天內</span></label><label><input type="radio" name="resp" value="3"><span>常常隔天</span></label></div></div>
+  <div class="q"><b><span class="n">5</span>下班後、休假時，你還會回 LINE 嗎？</b><div class="opts" data-q="after">
+   <label><input type="radio" name="after" value="0"><span>不會，有自動告知</span></label><label><input type="radio" name="after" value="2"><span>偶爾</span></label><label><input type="radio" name="after" value="3"><span>幾乎每天</span></label></div></div>
+  <div class="q"><b><span class="n">6</span>目前有設定哪些功能？（可複選）</b><div class="opts" data-q="feat">
+   <label><input type="checkbox" name="feat" value="welcome"><span>加好友歡迎訊息</span></label><label><input type="checkbox" name="feat" value="auto"><span>關鍵字自動回應</span></label><label><input type="checkbox" name="feat" value="menu"><span>圖文選單</span></label><label><input type="checkbox" name="feat" value="hours"><span>非營業時間訊息</span></label><label><input type="checkbox" name="feat" value="tags"><span>好友標籤／分眾</span></label><label><input type="checkbox" name="feat" value="none"><span>都沒有</span></label></div></div>
+  <div class="q"><b><span class="n">7</span>客人怎麼預約或下單？</b><div class="opts" data-q="book">
+   <label><input type="radio" name="book" value="0"><span>有線上預約／表單</span></label><label><input type="radio" name="book" value="2"><span>私訊來回確認</span></label><label><input type="radio" name="book" value="3"><span>電話＋私訊＋紙本混著</span></label></div></div>
+  <div class="q"><b><span class="n">8</span>過去一個月，有沒有因為晚回或漏看而流失的客人？</b><div class="opts" data-q="lost">
+   <label><input type="radio" name="lost" value="0"><span>沒有</span></label><label><input type="radio" name="lost" value="1"><span>1–2 位</span></label><label><input type="radio" name="lost" value="4"><span>3–5 位</span></label><label><input type="radio" name="lost" value="8"><span>更多，或不知道</span></label></div></div>
+  <div class="q"><b><span class="n">9</span>多久發一次推播給好友？</b><div class="opts" data-q="bc">
+   <label><input type="radio" name="bc" value="0"><span>每月有規劃</span></label><label><input type="radio" name="bc" value="2"><span>想到才發</span></label><label><input type="radio" name="bc" value="3"><span>幾乎沒發</span></label></div></div>
+  <div class="q"><b><span class="n">10</span>一位客人平均消費多少？（用來估算漏單金額）</b>
+   <div class="row"><input type="number" id="aov" aria-label="一位客人平均消費（元）" min="0" step="50" placeholder="例如 800" inputmode="numeric"><div class="small" style="align-self:center">元／次。不確定可以留空，會用行業平均估算。</div></div></div>
+  <button class="btn" type="button" id="go" style="width:100%;margin-top:6px">看我的健檢結果</button>
+  <p class="small" style="text-align:center">結果只在你的瀏覽器計算，不會自動送出任何資料。</p>
+ </form>
+</div>
+
+<section id="result" class="wrap" aria-live="polite">
+ <div class="score"><div class="ring" id="ring">--</div><div><div class="eyebrow" style="color:var(--gold)">你的小店 LINE 健檢分數</div><h2 id="grade" style="color:#fff;margin:4px 0"></h2><div id="gradeTxt" style="color:#ddd"></div></div></div>
+ <div class="kpis">
+  <div class="kpi"><div class="v" id="kHours">0</div><div class="l">小時／月：花在回重複問題</div></div>
+  <div class="kpi"><div class="v" id="kSave">0</div><div class="l">小時／月：設定好後可省下</div></div>
+  <div class="kpi"><div class="v" id="kLost">NT$0</div><div class="l">每月可能流失的營收（估）</div></div>
+ </div>
+ <p class="small">估算方式：每則重複訊息平均花 1.5 分鐘處理；自動化約可處理其中 70%；流失營收＝流失客人數 × 客單價。數字是讓你看見規模的估算，實際以你的帳號數據為準。</p>
+
+ <h2 style="margin-top:26px">今天就能自己改的 3 件事</h2>
+ <div id="fixes"></div>
+
+
+
+ 
+ <p style="margin-top:20px"><a class="btn ghost" href="#quiz" onclick="location.reload()">重新健檢</a></p>
+</section>
+<section class="wrap" id="fee"><h2>你的 LINE 該用哪一個月費方案？</h2><p class="muted">LINE 官方在 2026/11/01 調整了費用。填兩個數字，馬上知道每個月要付多少。</p>
+<div class="row"><label>好友人數（可以推播的）<input type="number" id="feeF" min="0" inputmode="numeric" placeholder="例：800"></label><label>每月推播幾次<input type="number" id="feeP" min="0" inputmode="numeric" placeholder="例：4"></label></div><div id="feeOut" aria-live="polite"></div>
+<p class="muted small">加入好友歡迎訊息、一對一聊天與自動回應不計入則數。金額未稅，整理自 <a href="https://tw.linebiz.com/column/LINEOA-2026-Price-Plan/" target="_blank" rel="noopener noreferrer">LINE 官方公告 ↗</a>，2026/12/24 查閱；實際以官方為準。</p></section>
+</main>
+<footer class="tf"><p>免費使用。內容只留在你的瀏覽器，不會上傳。　<a class="textlink" href="https://kenplus.tw">kenplus.tw</a></p></footer>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[data-line]');if(a&&a.dataset.line&&navigator.clipboard){navigator.clipboard.writeText(a.dataset.line).then(()=>{const n=document.createElement('span');n.className='copied';n.textContent="已複製你的問題，到 LINE 貼上就能送出。";a.after(n);setTimeout(()=>n.remove(),6000)},()=>{})}})</script><script src="../assets/zh/line-checkup.js"></script>
+</body></html>
