@@ -1,11 +1,74 @@
 # Reality-OS Prompts｜把混亂整理成下一步
 
-**Free AI prompts that turn chaos into your next step.** Works with Claude, ChatGPT and Gemini.
-免費 AI 提示詞：把腦中、資料夾裡、生活中的混亂，整理成今天就能做的下一步。繁體中文與英文雙語。
+**Free tools and AI prompts that turn chaos into your next step.** Works with Claude, ChatGPT and Gemini.
+免費工具和 AI 提示詞：把腦中、資料夾裡、生活中的混亂，整理成今天就能做的下一步。繁體中文與英文雙語。
 
 Made by 芒果 Ken｜時光整理所 × Reality-OS｜[kenplus.tw](https://kenplus.tw)
 
 ---
+
+## Start here｜從這裡開始
+
+1. **Code → Download ZIP**, then unzip. 按 **Code → Download ZIP**，解壓縮。
+2. Open `index.html` and choose English or 中文. 打開 `index.html`，選語言。
+
+No sign-up, no install, works offline. What you type stays in your own browser.
+不用註冊、不用安裝，沒有網路也能用。你寫的內容只留在自己的瀏覽器。
+
+## Tools｜工具
+
+| Tool 工具 | What it does 用途 | File 檔案 |
+|---|---|---|
+| Option Comparison<br>選項比較 | Stuck between two or three options? Score what matters and see which leads, and by how much.<br>兩三個選項選不下去時，把在乎的事打分數，看出目前最高分和差多少。 | [en](en/01-decide.html) · [zh](zh/01-decide.html) |
+| One Draft, Many Platforms<br>一稿多平台 | Paste one core draft, get a rewriting prompt for each platform, then check the result.<br>貼上一份核心稿，做出各平台改寫用的提示詞，再檢查成稿。 | [en](en/02-remix.html) · [zh](zh/02-remix.html) |
+| AI Work Split<br>AI 分工試算 | List your routine work and see which task to hand to AI first and which to keep.<br>列出一週的例行工作，看哪一件先交給 AI，哪些自己留著。 | [en](en/03-split.html) · [zh](zh/03-split.html) |
+| Entry Point Check<br>切入點檢查 | Before you start, check whether anyone pays for it and who you would serve.<br>想做一個題目前，先看有沒有人付錢、你要服務誰。 | [en](en/04-cut.html) · [zh](zh/04-cut.html) |
+| Three-Tier Pricing<br>三層定價試算 | Work out your floor price, what you earn per hour and how many sales you need.<br>算出底價、每小時實得，和每月要賣幾份才達標。 | [en](en/05-price.html) · [zh](zh/05-price.html) |
+| 5-Minute Sort<br>五分鐘整理 | Get everything out of your head, sort it into four piles and pick up just one thing today.<br>把腦中的事倒出來、分四堆，今天只拿起一件。 | [en](en/five-minute.html) · [zh](zh/five-minute.html) |
+| Worry Sorter<br>M2 降噪單 | Separate facts from worries that haven’t happened and keep one 15-minute move.<br>把事實和還沒發生的擔心分開，留下一個 15 分鐘動作。 | [en](en/worry.html) · [zh](zh/worry.html) |
+| My Desk<br>我的整理台 | Look back at decisions, copy your week, back up and restore.<br>回看決定、複製一週紀錄、備份與還原。 | [en](en/desk.html) · [zh](zh/desk.html) |
+| Situation Comparisons<br>場景比較 | 13 situations such as renting, changing jobs and contractor quotes, hidden costs included.<br>租房、換工作、裝潢報價等 13 種情況，連沒寫出來的成本一起比。 | [en](en/compare.html) · [zh](zh/compare.html) |
+| One-Person Business Check<br>一人事業營運盤點 | Eight questions that show the two places to fix first.<br>八題，看出最該先修的兩個地方。 | [en](en/checkup.html) · [zh](zh/checkup.html) |
+| LINE Check for Small Shops<br>小店 LINE 健檢 | See which settings your LINE Official Account is missing and estimate the monthly fee (Taiwan plans).<br>看出店裡的 LINE 官方帳號缺了哪些設定，並試算月費（台灣方案）。 | [en](en/line-checkup.html) · [zh](zh/line-checkup.html) |
+| 10 LINE Auto-Replies<br>LINE 10 題自動回覆 | Fill in your shop details and get 10 replies to paste into a LINE Official Account.<br>填店裡的資料，做出 10 題可以貼進 LINE 官方帳號的回覆。 | [en](en/line-replies.html) · [zh](zh/line-replies.html) |
+| Running-Low List<br>快用完提醒單 | Note when you opened filters, detergent or skincare, and get reminded before they run out.<br>記下濾心、洗衣精、保養品哪天開始用，快用完時提醒你。 | [en](en/refill.html) · [zh](zh/refill.html) |
+| Three Lamps Prayer Card<br>無力時的三盞燈禱告卡 | For the days when you have no strength to pray. Three short sentences are enough.<br>沒有力氣禱告的時候，寫三句話就好。 | [en](en/three-lamps.html) · [zh](zh/three-lamps.html) |
+| Say It Today<br>三分鐘來得及行動卡 | One person, one sentence, one time. Send the thing you keep meaning to say.<br>一個人、一句話、一個時間。把一直沒說的那句話，今天送出去。 | [en](en/say-it-today.html) · [zh](zh/say-it-today.html) |
+| Low-Battery Plan<br>15 分鐘低電量對照卡 | On tired days you don’t have to stop. Switch to a version you can finish in 15 minutes.<br>沒力氣的日子，不用停下來，換一個 15 分鐘就做得完的版本。 | [en](en/low-battery.html) · [zh](zh/low-battery.html) |
+| 3-Minute Daily Check<br>每日 3 分鐘狀態檢核 | Four questions. Write the first thing that comes to mind and stop after three minutes.<br>四個問題，寫下第一個念頭就好，超過三分鐘就停筆。 | [en](en/daily-check.html) · [zh](zh/daily-check.html) |
+| One Step Forward<br>今天往前一步 | Pick one thing in front of you and spend five minutes turning it into a step you can take today.<br>選一件眼前的事，花五分鐘整理成今天做得到的一步。 | [en](en/one-step.html) · [zh](zh/one-step.html) |
+| Four Areas of Life<br>整理人生四格盤點表 | Score your health, home, money and work. This week, sort out only the lowest one.<br>身體、環境、財務、事業各打一個分數，這週只整理最低的那一格。 | [en](en/four-areas.html) · [zh](zh/four-areas.html) |
+| Three-Part Life Check<br>生活三格檢核表 | A few questions each on food, home and money. Find the weakest one in five minutes.<br>身體、環境、財務各幾題，五分鐘看出最弱的一格。 | [en](en/three-check.html) · [zh](zh/three-check.html) |
+| Three Checks Before You Buy<br>買之前的三個檢查點 | Before an appliance, supplement or device: check the evidence, the fit and what it costs to keep.<br>買家電、營養品或設備前，先看證據、適不適合，和買了之後要花多少。 | [en](en/before-you-buy.html) · [zh](zh/before-you-buy.html) |
+| True Monthly Cost<br>總持有成本試算卡 | Put two options side by side and see what each really costs per month.<br>兩個方案放在一起，算出每個月真正花多少。 | [en](en/true-cost.html) · [zh](zh/true-cost.html) |
+| Before You Start a Business<br>經營評估清單 | Seven questions to answer before you join or start one.<br>加入或開始一個生意前，先回答七個問題。 | [en](en/business-questions.html) · [zh](zh/business-questions.html) |
+| Five-Day Life Map<br>五天整理人生地圖 | One box a day: notice, find tools, count the cost, find leverage, choose.<br>一天一格：看見、找工具、算成本、看懂槓桿、做選擇。 | [en](en/five-day-map.html) · [zh](zh/five-day-map.html) |
+| What Do I Actually Do? Four Boxes<br>說清楚我在做什麼：四格 | You do a bit of everything and can’t explain it? Sort it into owner, sign, tools and bread.<br>什麼都會一點，卻說不清楚？把手上的事放進店主、招牌、工具、麵包四格。 | [en](en/four-boxes.html) · [zh](zh/four-boxes.html) |
+| Use What You Already Made<br>把才幹拿出來 | Find five things you made but never used, pick one and hand it to someone within seven days.<br>找出五件你做過、卻沒拿出來用的東西，選一件，七天內給出去。 | [en](en/use-your-strengths.html) · [zh](zh/use-your-strengths.html) |
+| 10 Questions for Your Parents<br>問爸媽的 10 題 | After dinner or over tea, ask just one. Listen first, and hold the advice.<br>吃完飯、泡茶的時候，挑一題問就好。先聽，不急著給意見。 | [en](en/ask-parents.html) · [zh](zh/ask-parents.html) |
+| Quiet Time in Eight Steps<br>靈修八步驟 | Pick a short Bible passage and write through the steps. Short answers are fine.<br>選一段短短的經文，照順序寫。寫得短沒關係。 | [en](en/quiet-time.html) · [zh](zh/quiet-time.html) |
+
+The situation comparisons cover 13 cases: renting, jobs, contractors, suppliers, insurance, courses, trips, software, big purchases, AI vendors, equipment, exercise and your own.
+場景比較有 13 種：租房、換工作、裝潢、供應商、保險、課程、旅行、軟體、買大件、AI 廠商、設備、運動，和你自己的題目。
+
+## Files to print or edit｜可以列印或編輯的檔案
+
+| File 檔案 | |
+|---|---|
+| From Mess to Clear (7-page workbook)<br>把混亂變成清楚（7 頁練習） | [en](files/en/toolkit.pdf) · [zh](files/zh/toolkit.pdf) |
+| Worry sheet<br>M2 降噪單 | [en](files/en/worry-sheet.pdf) · [zh](files/zh/worry-sheet.pdf) |
+| #02 Watercolor style card<br>#02 水彩風格卡 | [en](files/en/02-watercolor-style-card.pdf) · [zh](files/zh/02-watercolor-style-card.pdf) |
+| #03-A Workflow check<br>#03-A 流程診斷表 | [en](files/en/03-a-workflow-check.pdf) · [zh](files/zh/03-a-workflow-check.pdf) |
+| #03-A Workflow check (spreadsheet)<br>#03-A 流程診斷表（試算表） | [en](files/en/03-a-workflow-check.xlsx) · [zh](files/zh/03-a-workflow-check.xlsx) |
+| #03-B Three layers of work<br>#03-B 三層分工圖 | [en](files/en/03-b-three-layers.pdf) · [zh](files/zh/03-b-three-layers.pdf) |
+| #03-C Before you add AI<br>#03-C 導入 AI 前檢查 | [en](files/en/03-c-before-ai-checklist.pdf) · [zh](files/zh/03-c-before-ai-checklist.pdf) |
+| #04-A Entry point prompt<br>#04-A 切入點提示詞 | [en](files/en/04-a-prompt.txt) · [zh](files/zh/04-a-prompt.txt) |
+| #04-B Before you enter a market<br>#04-B 進市場前檢查 | [en](files/en/04-b-checklist.pdf) · [zh](files/zh/04-b-checklist.pdf) |
+| #04-C Entry point worksheet<br>#04-C 切入點三層表 | [en](files/en/04-c-matrix.pdf) · [zh](files/zh/04-c-matrix.pdf) |
+| #05 Starter kit<br>#05 起步包 | [en](files/en/05-starter-kit.pdf) · [zh](files/zh/05-starter-kit.pdf) |
+| Three Lamps blank card<br>三盞燈空白卡 | [en](files/en/three-lamps-card.png) · [zh](files/zh/three-lamps-card.png) |
+
+# Prompts｜提示詞
 
 ## 1. 五分鐘降噪｜5-minute brain dump
 
@@ -49,13 +112,14 @@ Made by 芒果 Ken｜時光整理所 × Reality-OS｜[kenplus.tw](https://kenplu
 
 ---
 
-## Want the full toolkits?｜完整工具包
+## Go further｜想繼續
 
 | | |
 |---|---|
-| 🌏 Gumroad（USD, worldwide） | [kenplus.gumroad.com](https://kenplus.gumroad.com) |
-| 🇹🇼 Shopify（TWD，台灣） | [aybrn3-sw.myshopify.com](https://aybrn3-sw.myshopify.com/collections/all) |
-| 🧭 Free 5-minute tool & services｜免費五分鐘整理工具與服務 | [kenplus.tw](https://kenplus.tw) |
+| 🌏 One-Person Bakery: ebook US$9, workbook US$29, desk US$79. Bilingual files | [kenplus.gumroad.com](https://kenplus.gumroad.com) |
+| 🇹🇼 一個人的麵包店：電子書 NT$299、手冊 NT$599、工作台 NT$1,899 | [aybrn3-sw.myshopify.com](https://aybrn3-sw.myshopify.com/collections/all) |
+| 🧭 Services and website｜服務與官網 | [kenplus.tw](https://kenplus.tw) |
+| 💬 Follow｜追蹤 | [YouTube](https://www.youtube.com/channel/UCFFfiHKzUGzDMT9eT37yMLQ) · [Instagram](https://www.instagram.com/ken.plus16/) · [Threads](https://www.threads.com/@ken.plus16) · [Facebook](https://www.facebook.com/ken.plus16) · [X](https://x.com/Kenplus9989) · [TikTok](https://www.tiktok.com/@ken.plus16) · [LINE](https://lin.ee/WicJl7c) |
 
-Free to use and share with credit to Reality-OS.
-免費使用與分享，請註明出處 Reality-OS。
+Free to use and share with credit to Reality-OS. All examples are made up.
+歡迎使用和分享，註明 Reality-OS 就可以。範例都是虛構情境。
