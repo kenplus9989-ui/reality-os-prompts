@@ -1,0 +1,18 @@
+.th{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1150px;margin:0 auto;padding:14px 24px}
+.th a{color:inherit;text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center}
+.th .lang{border:1px solid currentColor;border-radius:999px;padding:0 16px}
+.tf{max-width:1102px;margin:40px auto 0;padding:20px 0;border-top:1px solid rgba(0,0,0,.12);font-size:15px}
+.copied{display:block;margin-top:8px;font-size:15px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:12px 0 34px}
+.tcard{display:block;padding:18px;border:1px solid rgba(0,0,0,.14);border-radius:14px;background:#fff;color:inherit;text-decoration:none}
+.tcard:hover,.tcard:focus-visible{border-color:#FF7A00}
+.tcard b{display:block;font-size:18px;margin-bottom:6px}.tcard span{font-size:15px;line-height:1.6}
+.tfiles{line-height:2;padding-left:1.2em}.tfiles small{opacity:.7}
+.troot{max-width:600px;margin:18vh auto;padding:0 24px;text-align:center}.troot .row{justify-content:center;display:flex;gap:12px}
+html[lang=en]{--sans:"Segoe UI",Inter,Roboto,Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}.tf{padding-left:24px;padding-right:24px}html[lang=en] body{word-break:normal;overflow-wrap:break-word}
+@media print{.th,.tf{display:none}}
+.card{max-width:760px}.card h2{font-size:22px;margin:34px 0 4px}.cf{display:block;font-weight:700;margin:18px 0}.cf .field{margin-top:6px}.cf textarea.field{min-height:76px;resize:vertical}
+.cnote{margin:6px 0 14px;font-size:16px;color:#4a4a4a}.cc{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:700;margin:14px 0}.cc input{width:22px;height:22px;accent-color:#FF7A00}
+.cr{border:0;padding:0;margin:18px 0}.cr legend{font-weight:700;margin-bottom:8px}.cr label{display:inline-block;margin:0 6px 8px 0;position:relative}.cr input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.cr span{display:inline-flex;min-width:44px;min-height:44px;padding:0 14px;align-items:center;justify-content:center;border:1px solid rgba(0,0,0,.25);border-radius:999px}
+.cr input:checked+span{background:#FF7A00;border-color:#FF7A00;color:#1F1F1F;font-weight:700}.cr input:focus-visible+span{outline:3px solid #1F1F1F;outline-offset:2px}.cres{white-space:pre-line;background:#FFF6EB;border-left:4px solid #FF7A00;padding:16px 18px;font-weight:700}
+.cmsg{min-height:1.6em}@media print{.crow,.cmsg{display:none!important}.card{max-width:none}.cf,.cr{break-inside:avoid}}
