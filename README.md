@@ -24,6 +24,7 @@ No sign-up, no install, works offline. What you type stays in your own browser.
 | AI Work Split<br>AI 分工試算 | List your routine work and see which task to hand to AI first and which to keep.<br>列出一週的例行工作，看哪一件先交給 AI，哪些自己留著。 | [en](en/03-split.html) · [zh](zh/03-split.html) |
 | Entry Point Check<br>切入點檢查 | Before you start, check whether anyone pays for it and who you would serve.<br>想做一個題目前，先看有沒有人付錢、你要服務誰。 | [en](en/04-cut.html) · [zh](zh/04-cut.html) |
 | Three-Tier Pricing<br>三層定價試算 | Work out your floor price, what you earn per hour and how many sales you need.<br>算出底價、每小時實得，和每月要賣幾份才達標。 | [en](en/05-price.html) · [zh](zh/05-price.html) |
+| **Get AI Back on Track**<br>**接回來** | AI stuck, off target or lost in a long chat? Pick what happened and get a message to paste into the same chat. Works with any AI.<br>AI 答錯方向、越改越遠、換對話就忘記？選一句，拿一段話貼回原本的對話，哪一家的 AI 都能用。 | [en](en/reconnect.html) · [zh](zh/reconnect.html) |
 | 5-Minute Sort<br>五分鐘整理 | Get everything out of your head, sort it into four piles and pick up just one thing today.<br>把腦中的事倒出來、分四堆，今天只拿起一件。 | [en](en/five-minute.html) · [zh](zh/five-minute.html) |
 | Worry Sorter<br>M2 降噪單 | Separate facts from worries that haven’t happened and keep one 15-minute move.<br>把事實和還沒發生的擔心分開，留下一個 15 分鐘動作。 | [en](en/worry.html) · [zh](zh/worry.html) |
 | My Desk<br>我的整理台 | Look back at decisions, copy your week, back up and restore.<br>回看決定、複製一週紀錄、備份與還原。 | [en](en/desk.html) · [zh](zh/desk.html) |
@@ -121,5 +122,5 @@ The situation comparisons cover 13 cases: renting, jobs, contractors, suppliers,
 | 🧭 Services and website｜服務與官網 | [kenplus.tw](https://kenplus.tw) |
 | 💬 Follow｜追蹤 | [YouTube](https://www.youtube.com/channel/UCFFfiHKzUGzDMT9eT37yMLQ) · [Instagram](https://www.instagram.com/ken.plus16/) · [Threads](https://www.threads.com/@ken.plus16) · [Facebook](https://www.facebook.com/ken.plus16) · [X](https://x.com/Kenplus9989) · [TikTok](https://www.tiktok.com/@ken.plus16) · [LINE](https://lin.ee/WicJl7c) |
 
-Free to use and share with credit to Reality-OS. All examples are made up.
-歡迎使用和分享，註明 Reality-OS 就可以。範例都是虛構情境。
+Free to use and share with credit to Reality-OS. Examples are made up, except the stories in Get AI Back on Track, which are my own.
+歡迎使用和分享，註明 Reality-OS 就可以。範例是虛構情境；「接回來」裡的十段經驗是我自己的。
