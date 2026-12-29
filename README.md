@@ -120,10 +120,14 @@ The situation comparisons cover 13 cases: renting, jobs, contractors, suppliers,
 
 | | |
 |---|---|
-| 🌏 One-Person Bakery: ebook US$9, workbook US$29, desk US$79. Bilingual files | [kenplus.gumroad.com](https://kenplus.gumroad.com) |
-| 🇹🇼 一個人的麵包店：電子書 NT$299、手冊 NT$599、工作台 NT$1,899 | [aybrn3-sw.myshopify.com](https://aybrn3-sw.myshopify.com/collections/all) |
-| 🧭 Services and website｜服務與官網 | [kenplus.tw](https://kenplus.tw) |
-| 💬 Follow｜追蹤 | [YouTube](https://www.youtube.com/channel/UCFFfiHKzUGzDMT9eT37yMLQ) · [Instagram](https://www.instagram.com/ken.plus16/) · [Threads](https://www.threads.com/@ken.plus16) · [Facebook](https://www.facebook.com/ken.plus16) · [X](https://x.com/Kenplus9989) · [TikTok](https://www.tiktok.com/@ken.plus16) · [LINE](https://lin.ee/WicJl7c) |
+| 先自己解決問題，工具入口在這｜Solve it yourself first | [kenplus.tw](https://kenplus.tw/) |
+| 卡住直接傳我，先看診斷適不適合｜Stuck? Message me | [LINE](https://line.me/R/ti/p/@221kknol) |
+| 數位商品9美元起，買完自己做｜Digital products from US$9 | [kenplus.gumroad.com](https://kenplus.gumroad.com/) |
+| 台幣數位商品299元起，直接買｜NT$299 and up | [Shopify](https://aybrn3-sw.myshopify.com/collections/all) |
+| 免費工具全放這，拿去直接用｜All free tools here | [GitHub](https://github.com/kenplus9989-ui/reality-os-prompts) |
+| 找我做診斷｜Hire me for a diagnosis | [Tasker](https://www.tasker.com.tw/workroom/reality-os) |
+| 每天陪你做完｜Daily陪做 membership | [Patreon](https://www.patreon.com/cw/Reality_OS_Brand_Studio) |
+| 💬 Follow｜追蹤 | [YouTube](https://www.youtube.com/channel/UCFFfiHKzUGzDMT9eT37yMLQ) · [Instagram](https://www.instagram.com/ken.plus16/) · [Threads](https://www.threads.com/@ken.plus16) · [Facebook](https://www.facebook.com/ken.plus16) · [X](https://x.com/Kenplus9989) · [TikTok](https://www.tiktok.com/@ken.plus16) |
 
 Free to use and share with credit to Reality-OS. Examples are made up, except the stories in Get AI Back on Track, which are my own.
 歡迎使用和分享，註明 Reality-OS 就可以。範例是虛構情境；「接回來」裡的十段經驗是我自己的。
