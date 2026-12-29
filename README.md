@@ -19,6 +19,9 @@ No sign-up, no install, works offline. What you type stays in your own browser.
 
 | Tool 工具 | What it does 用途 | File 檔案 |
 |---|---|---|
+| **Notice Image Maker**<br>**做一張公告圖** | Closed, new hours, or a new item? Fill in a few words, download, and post.<br>公休、換時間、出新品，填幾個字，下載就能貼出去。 | [en](en/shop-notice.html) · [zh](zh/shop-notice.html) |
+| **Did I Really Say That?**<br>**對原稿檢查** | Did the AI add numbers or quotes you never said? Paste both and compare.<br>AI 幫你改過的文章，有沒有多出你沒說過的數字和引號？貼上來對一次。 | [en](en/post-check.html) · [zh](zh/post-check.html) |
+| **Is It Worth Setting Up?**<br>**值不值得做** | Before you turn a task into a process or hand it to AI, see how soon you earn the time back.<br>想把一件事寫成流程或交給 AI 之前，先算多久拿得回花掉的時間。 | [en](en/worth-it.html) · [zh](zh/worth-it.html) |
 | Option Comparison<br>選項比較 | Stuck between two or three options? Score what matters and see which leads, and by how much.<br>兩三個選項選不下去時，把在乎的事打分數，看出目前最高分和差多少。 | [en](en/01-decide.html) · [zh](zh/01-decide.html) |
 | One Draft, Many Platforms<br>一稿多平台 | Paste one core draft, get a rewriting prompt for each platform, then check the result.<br>貼上一份核心稿，做出各平台改寫用的提示詞，再檢查成稿。 | [en](en/02-remix.html) · [zh](zh/02-remix.html) |
 | AI Work Split<br>AI 分工試算 | List your routine work and see which task to hand to AI first and which to keep.<br>列出一週的例行工作，看哪一件先交給 AI，哪些自己留著。 | [en](en/03-split.html) · [zh](zh/03-split.html) |
