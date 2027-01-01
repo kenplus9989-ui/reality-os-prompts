@@ -1,5 +1,19 @@
 # Reality-OS｜公開修正紀錄
 
+## 2027-01-02｜GitHub 免費工具庫改為線上優先入口
+
+**原先摩擦：** README 的第一步要求所有訪客先下載 ZIP、解壓縮，再開啟本機檔案；想直接試用的訪客還得理解 GitHub 原始碼連結與離線檔案的差異。
+
+**查核依據：** 官網已提供公開免費工具箱（https://kenplus.tw/tools/）與五大主題中樞（https://kenplus.tw/hub/）；GitHub 倉庫仍保留可下載的離線版本。
+
+**修正：** README 第一入口改為官網線上免費工具、五大主題與直接合作路線；ZIP 下載保留為離線選項。明確標示 README 表格中的 en／zh 是原始檔，避免訪客誤以為點擊後就是可操作工具。
+
+**受影響入口：**
+- [GitHub README](https://github.com/kenplus9989-ui/reality-os-prompts)
+- [官網免費工具箱](https://kenplus.tw/tools/)
+- [五大主題中樞](https://kenplus.tw/hub/)
+- [直接合作路線](https://cdn.jsdelivr.net/gh/kenplus9989-ui/reality-os-prompts@main/zh/exchange.html)
+
 本頁記錄公開資訊、服務範圍與交付承諾的修正。每筆紀錄保留原本說法、查核依據、修正內容與受影響入口；不把修正後的版本冒充成一開始就正確。
 
 ## 2027-01-01｜短片代做與自助工作台價格區分
