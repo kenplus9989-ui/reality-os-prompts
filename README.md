@@ -162,3 +162,11 @@ Free to use and share with credit to Reality-OS. Examples are made up, except th
 ## Public corrections｜公開修正紀錄
 
 See [CHANGELOG.md](CHANGELOG.md) for dated corrections to public information, service scope and delivery promises. Every correction records the prior statement, evidence and updated version.
+
+
+## Direct service & first-exchange routes
+
+- [三項服務盤點工具](https://kenplus.tw/service-tools)
+- [三條直接合作路線](https://cdn.jsdelivr.net/gh/kenplus9989-ui/reality-os-prompts@main/zh/exchange.html)
+- [2027 第一筆交換：校正版 7 日發布稿與提案草稿](campaign/2027-first-exchange-corrected.md)
+- [公開修正紀錄](CHANGELOG.md)
