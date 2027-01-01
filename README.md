@@ -17,6 +17,12 @@ No sign-up, no install, works offline. What you type stays in your own browser.
 
 ## Tools｜工具
 
+**To use a tool, do not click en or zh in the table below. That opens the source code. Go to the top of this page, click Code, then Download ZIP, unzip it, and open index.html to choose your language and tool.**
+**要用工具，不要點下表裡的en或zh，那會打開原始碼。回到本頁最上方按Code再按Download ZIP，解壓縮後打開index.html，選語言再選工具。**
+
+**Paid entries are also at the bottom of this page under Go further. Digital products: [Gumroad](https://kenplus.gumroad.com/) and [Shopify](https://aybrn3-sw.myshopify.com/collections/all). Diagnosis: [Tasker service detail](https://www.tasker.com.tw/workroom/reality-os/service-detail/52602). Membership: [Patreon](https://www.patreon.com/cw/Reality_OS_Brand_Studio).**
+**付費入口也在本頁最下方的想繼續。數位商品看[Gumroad](https://kenplus.gumroad.com/)與[Shopify](https://aybrn3-sw.myshopify.com/collections/all)，診斷看[Tasker診斷詳情頁](https://www.tasker.com.tw/workroom/reality-os/service-detail/52602)，會員看[Patreon](https://www.patreon.com/cw/Reality_OS_Brand_Studio)。**
+
 | Tool 工具 | What it does 用途 | File 檔案 |
 |---|---|---|
 | **Notice Image Maker**<br>**做一張公告圖** | Closed, new hours, or a new item? Fill in a few words, download, and post.<br>公休、換時間、出新品，填幾個字，下載就能貼出去。 | [en](en/shop-notice.html) · [zh](zh/shop-notice.html) |
@@ -125,7 +131,7 @@ The situation comparisons cover 13 cases: renting, jobs, contractors, suppliers,
 | 數位商品9美元起，買完自己做｜Digital products from US$9 | [kenplus.gumroad.com](https://kenplus.gumroad.com/) |
 | 台幣數位商品299元起，直接買｜NT$299 and up | [Shopify](https://aybrn3-sw.myshopify.com/collections/all) |
 | 免費工具全放這，拿去直接用｜All free tools here | [GitHub](https://github.com/kenplus9989-ui/reality-os-prompts) |
-| 找我做診斷｜Hire me for a diagnosis | [Tasker](https://www.tasker.com.tw/workroom/reality-os) |
+| 找我做診斷｜Hire me for a diagnosis | [Tasker](https://www.tasker.com.tw/workroom/reality-os/service-detail/52602) |
 | 每天陪你做完｜Daily membership | [Patreon](https://www.patreon.com/cw/Reality_OS_Brand_Studio) |
 | 💬 Follow｜追蹤 | [YouTube](https://www.youtube.com/channel/UCFFfiHKzUGzDMT9eT37yMLQ) · [Instagram](https://www.instagram.com/ken.plus16/) · [Threads](https://www.threads.com/@ken.plus16) · [Facebook](https://www.facebook.com/ken.plus16) · [X](https://x.com/Kenplus9989) · [TikTok](https://www.tiktok.com/@ken.plus16) |
 
