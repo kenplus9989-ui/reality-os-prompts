@@ -5,6 +5,8 @@
 
 Made by 芒果 Ken｜時光整理所 × Reality-OS｜[kenplus.tw](https://kenplus.tw)
 
+每週一封，把工作整理好（免費訂閱，工具照常免註冊使用）：https://preview.mailerlite.io/forms/2898405/208497890533836435/share
+
 ---
 
 ## Start here｜從這裡開始
