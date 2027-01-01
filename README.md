@@ -9,18 +9,24 @@ Made by 芒果 Ken｜時光整理所 × Reality-OS｜[kenplus.tw](https://kenplu
 
 ## Start here｜從這裡開始
 
-1. **Code → Download ZIP**, then unzip. 按 **Code → Download ZIP**，解壓縮。
-2. Open `index.html` and choose English or 中文. 打開 `index.html`，選語言。
+**Use a tool now｜直接打開使用**
+- [Open all free tools｜打開免費工具箱](https://kenplus.tw/tools/)
+- [Choose one of the five work themes｜從五大主題選入口](https://kenplus.tw/hub/)
+- [Choose a service or direct project route｜選服務或直接委託](https://cdn.jsdelivr.net/gh/kenplus9989-ui/reality-os-prompts@main/zh/exchange.html)
 
-No sign-up, no install, works offline. What you type stays in your own browser.
-不用註冊、不用安裝，沒有網路也能用。你寫的內容只留在自己的瀏覽器。
+不用先下載、註冊或加入會員。免費工具頁會說明資料如何處理；需要找人協作時，直接選服務或委託，不必先走完免費工具。
+
+**Need an offline copy｜需要離線版本**
+1. Open **Code → Download ZIP**, then unzip. 按 **Code → Download ZIP**，解壓縮。
+2. Open `index.html` and choose English or 中文. 打開 `index.html`，選語言。
+3. The downloaded copy works offline. 下載版可離線使用。
 
 ## Tools｜工具
 
-**To use a tool, do not click en or zh in the table below. That opens the source code. Go to the top of this page, click Code, then Download ZIP, unzip it, and open index.html to choose your language and tool.**
-**要用工具，不要點下表裡的en或zh，那會打開原始碼。回到本頁最上方按Code再按Download ZIP，解壓縮後打開index.html，選語言再選工具。**
+The `en` and `zh` file links below open the source files in GitHub; they are for inspection or offline use. To use the tools in your browser, open [kenplus.tw/tools](https://kenplus.tw/tools/) instead.
+下表的 `en`、`zh` 是 GitHub 原始檔，適合查看程式或下載離線使用。要直接在瀏覽器使用，請開啟[官網免費工具箱](https://kenplus.tw/tools/)。
 
-**Paid entries are also at the bottom of this page under Go further. Digital products: [Gumroad](https://kenplus.gumroad.com/) and [Shopify](https://aybrn3-sw.myshopify.com/collections/all). Diagnosis: [Tasker service detail](https://www.tasker.com.tw/workroom/reality-os/service-detail/52602). Membership: [Patreon](https://www.patreon.com/cw/Reality_OS_Brand_Studio).**
+**Choose how to continue｜選擇下一步：** [DIY digital products on Gumroad](https://kenplus.gumroad.com/) · [台幣數位商品 Shopify](https://aybrn3-sw.myshopify.com/collections/all) · [服務與直接委託](https://cdn.jsdelivr.net/gh/kenplus9989-ui/reality-os-prompts@main/zh/exchange.html) · [Patreon 會員](https://www.patreon.com/cw/Reality_OS_Brand_Studio)
 **付費入口也在本頁最下方的想繼續。數位商品看[Gumroad](https://kenplus.gumroad.com/)與[Shopify](https://aybrn3-sw.myshopify.com/collections/all)，診斷看[Tasker診斷詳情頁](https://www.tasker.com.tw/workroom/reality-os/service-detail/52602)，會員看[Patreon](https://www.patreon.com/cw/Reality_OS_Brand_Studio)。**
 
 | Tool 工具 | What it does 用途 | File 檔案 |
