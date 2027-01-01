@@ -137,3 +137,23 @@ The situation comparisons cover 13 cases: renting, jobs, contractors, suppliers,
 
 Free to use and share with credit to Reality-OS. Examples are made up, except the stories in Get AI Back on Track, which are my own.
 歡迎使用和分享，註明 Reality-OS 就可以。範例是虛構情境；「接回來」裡的十段經驗是我自己的。
+
+
+## 服務交付工具（繁體中文）
+
+已新增三項免登入、瀏覽器本機運算的服務準備工具：
+
+- [服務工具入口](zh/service-tools.html)
+- [決策診斷會前盤點](zh/service-decision.html)：現況、目標、選項、事實、未知、代價與最小驗證，可下載 JSON。
+- [AI 流程效益與驗收規格](zh/service-automation.html)：時間效益估算、流程規格、五項驗收測試及人工回退，可下載 JSON。
+- [團隊 AI 工作坊課前盤點](zh/service-workshop.html)：參與者工作、適配檢查、人工決策邊界及 7／30 天追蹤，可下載 JSON。
+
+### 既有服務與價格對照
+
+- 決策診斷：NT$3,800／90 分鐘。
+- 30 天系統共作：NT$15,000。
+- 30 天系統實作：NT$38,000。
+- 團隊 AI 工作坊：公開起價 NT$24,000，依參與人數、場景與交付範圍確認。
+- 短片代做：單支 NT$1,500；NT$1,899 是短片工作台數位商品，不是代做服務。
+
+工具僅在使用者目前瀏覽器處理資料，不會自動上傳、預約或收款。請勿輸入不必要的敏感個資。
