@@ -157,3 +157,8 @@ Free to use and share with credit to Reality-OS. Examples are made up, except th
 - 短片代做：單支 NT$1,500；NT$1,899 是短片工作台數位商品，不是代做服務。
 
 工具僅在使用者目前瀏覽器處理資料，不會自動上傳、預約或收款。請勿輸入不必要的敏感個資。
+
+
+## Public corrections｜公開修正紀錄
+
+See [CHANGELOG.md](CHANGELOG.md) for dated corrections to public information, service scope and delivery promises. Every correction records the prior statement, evidence and updated version.
