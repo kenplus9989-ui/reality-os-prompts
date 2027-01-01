@@ -31,3 +31,9 @@
 **調整：** Cloudflare 建立單一路徑 302 Redirect：/service-tools 與 /service-tools/ 導向服務工具入口。
 
 **範圍：** 只匹配 kenplus.tw 這兩個精確路徑，不影響其他網站頁面；既有 WWW 導向規則未更動。
+
+## 2027-01-01｜新增直接合作入口
+
+**官方入口：** https://kenplus.tw/exchange
+
+**路線：** 現有決策診斷 NT$3,800、既有需求逐案委託、錄音變短片單支代做 NT$1,500。NT$1,899 明確標示為自助工作台數位商品，避免與代做服務混淆。各路線均導向既有服務頁、Tasker、Shopify／Gumroad 與售後支援。
