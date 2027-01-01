@@ -34,6 +34,8 @@
 
 ## 2027-01-01｜新增直接合作入口
 
-**官方入口：** https://kenplus.tw/exchange
+**公開入口：** https://cdn.jsdelivr.net/gh/kenplus9989-ui/reality-os-prompts@main/zh/exchange.html
+
+`kenplus.tw/exchange` 的 Cloudflare 導向規則尚未啟用；目前先使用以上公開頁面連結。
 
 **路線：** 現有決策診斷 NT$3,800、既有需求逐案委託、錄音變短片單支代做 NT$1,500。NT$1,899 明確標示為自助工作台數位商品，避免與代做服務混淆。各路線均導向既有服務頁、Tasker、Shopify／Gumroad 與售後支援。
