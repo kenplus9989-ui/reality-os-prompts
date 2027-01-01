@@ -112,7 +112,7 @@ NT$3,800／90 分鐘。查看規格與自評：https://kenplus.tw/menu/solo/
 
 每條路都有獨立交付與驗收，不必先加入會員或走完免費工具流程。
 
-服務入口：https://kenplus.tw/exchange
+服務入口：https://cdn.jsdelivr.net/gh/kenplus9989-ui/reality-os-prompts@main/zh/exchange.html
 
 ---
 
